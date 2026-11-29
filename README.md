@@ -336,3 +336,7 @@ Times New Roman font.
 - Simulation uses **Gymnasium** and **MuJoCo**.
 - The adaptation method follows **RMA** (Kumar et al., "RMA: Rapid Motor Adaptation for Legged
   Robots", RSS 2021).
+- **AI tools:** OpenAI Codex and Claude Code were used as coding assistants for the training,
+  evaluation and plotting code, the tests, and running analyses. The students designed the
+  experiments, reviewed all generated code and verified every reported number against the stored
+  results.
