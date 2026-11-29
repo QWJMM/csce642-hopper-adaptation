@@ -1,0 +1,9 @@
+method,n_seeds,n_failed,failed_seeds
+nominal,10,1,4
+dr,10,0,-
+oracle,10,0,-
+history_mlp,10,0,-
+hmlp_frozen,10,0,-
+rma,10,0,-
+rma_true_z,10,0,-
+rma_const_z,10,0,-

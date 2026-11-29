@@ -1,0 +1,2 @@
+diff,ci_low,ci_high,relative_to_control,ci_excludes_zero,n_seeds_min,gap_exists
+217.73945094545275,114.57913366930644,342.7705115828291,0.6193600044874293,True,3,False

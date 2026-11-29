@@ -1,0 +1,13 @@
+# Training ranges for the dynamics parameters e (sampled independently at every reset).
+# All values are multiplicative scales relative to the nominal MuJoCo model.
+randomization:
+  gain_range: [0.3, 1.3]      # per-actuator scale of actuator_gear, sampled independently per actuator
+  mass_range: [0.7, 1.3]      # one shared scale for every body's mass AND inertia
+  friction_range: [0.5, 1.5]  # scale of the sliding-friction column of geom_friction
+
+# Fixed evaluation parameter set (shared by all methods).
+eval:
+  n_params: 50
+  eval_seed: 20260923         # separate from all training seeds
+  episodes_per_param: 2
+  nominal_episodes: 10

@@ -1,0 +1,20 @@
+# Phase-2 methods. Present in every run's config.yaml; only history_mlp / rma use them.
+history:
+  length: 50          # H: most recent completed steps (obs_i, action_i)
+  latent_dim: 8       # M2 encoder output dim == RMA z / z_hat dim
+  embed_dim: 32       # per-step embedding width of the 1-D CNN encoder
+  channels: 32        # Conv1d channels
+  conv_impl: im2col   # how the Conv1d layers are computed: im2col (fast) | native (torch conv1d); same
+                      # function and parameters, equal up to float32 rounding (see README)
+  encoder_lr: null    # history_mlp only: learning rate of the history encoders (separate Adam group,
+                      # annealed like ppo.learning_rate); null = same rate as the rest of the network
+
+rma:
+  mu_hidden: [64, 64]       # environment-factor encoder mu: e -> z
+  phase2_steps: 500000      # requested; phase 1 = total - phase 2 (exact split recorded in config.yaml)
+  phase2_batch_steps: 2048  # env steps per DAgger round
+  phase2_epochs: 5
+  phase2_minibatch: 256
+  phase2_lr: 0.001
+  phase2_action: mean       # the policy acts with the Gaussian mean during phase-2 collection
+  phase2_buffer_rounds: 8   # phi trains on the last 8 rounds (DAgger aggregation; all data collected with z_hat)

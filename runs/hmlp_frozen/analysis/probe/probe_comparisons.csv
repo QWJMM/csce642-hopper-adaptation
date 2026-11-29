@@ -1,0 +1,3 @@
+comparison,test,diff,lo,hi,n
+hmlp_frozen_actor - random_enc,paired t (same seeds),-0.0053628208682803625,-0.012614920322741512,0.0018892785861807865,20
+raw_history - hmlp_frozen_actor,paired t (same seeds),0.15768745210876656,0.13335965934561445,0.18201524487191867,20

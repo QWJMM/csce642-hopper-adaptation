@@ -1,0 +1,15 @@
+{
+  "root": "runs\\screen_hopper",
+  "n_params": 50,
+  "episodes": 2,
+  "eval_seed": 20260923,
+  "methods": [
+    "history_mlp",
+    "rma"
+  ],
+  "labels": {
+    "history_mlp": "hmlp",
+    "rma": "rma"
+  },
+  "controls": true
+}

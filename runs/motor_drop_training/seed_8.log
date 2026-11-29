@@ -1,0 +1,62 @@
+seed=8 step=2048 motor_drops=2 sps=187
+seed=8 step=51200 motor_drops=137 sps=262
+seed=8 step=102400 motor_drops=300 sps=253
+seed=8 step=153600 motor_drops=478 sps=265
+seed=8 step=204800 motor_drops=649 sps=264
+seed=8 step=256000 motor_drops=806 sps=263
+seed=8 step=307200 motor_drops=964 sps=266
+seed=8 step=358400 motor_drops=1115 sps=265
+seed=8 step=409600 motor_drops=1256 sps=265
+seed=8 step=460800 motor_drops=1405 sps=263
+seed=8 step=512000 motor_drops=1579 sps=266
+seed=8 step=563200 motor_drops=1722 sps=267
+seed=8 step=614400 motor_drops=1872 sps=270
+seed=8 step=665600 motor_drops=2020 sps=273
+seed=8 step=716800 motor_drops=2178 sps=277
+seed=8 step=768000 motor_drops=2324 sps=276
+seed=8 step=819200 motor_drops=2476 sps=276
+seed=8 step=870400 motor_drops=2629 sps=274
+seed=8 step=921600 motor_drops=2780 sps=273
+seed=8 step=972800 motor_drops=2920 sps=273
+seed=8 step=1024000 motor_drops=3070 sps=273
+seed=8 step=1075200 motor_drops=3227 sps=273
+seed=8 step=1126400 motor_drops=3377 sps=273
+seed=8 step=1177600 motor_drops=3531 sps=272
+seed=8 step=1228800 motor_drops=3688 sps=272
+seed=8 step=1280000 motor_drops=3836 sps=272
+seed=8 step=1331200 motor_drops=3980 sps=270
+seed=8 step=1382400 motor_drops=4130 sps=269
+seed=8 step=1433600 motor_drops=4274 sps=269
+seed=8 step=1484800 motor_drops=4408 sps=266
+seed=8 step=1536000 motor_drops=4548 sps=147
+seed=8 step=1587200 motor_drops=4702 sps=147
+seed=8 step=1638400 motor_drops=4849 sps=145
+seed=8 step=1689600 motor_drops=4992 sps=142
+seed=8 step=1740800 motor_drops=5150 sps=140
+seed=8 step=1792000 motor_drops=5296 sps=139
+seed=8 step=1843200 motor_drops=5449 sps=138
+seed=8 step=1894400 motor_drops=5602 sps=138
+seed=8 step=1945600 motor_drops=5753 sps=137
+seed=8 step=1996800 motor_drops=5910 sps=136
+{
+  "trained": {
+    "static_return": 395.7606443949667,
+    "reached": 0.6,
+    "changed_return": 18.216563098056902,
+    "control_return": 18.18231109746133,
+    "changed_survival": 0.0,
+    "control_survival": 0.0,
+    "return_effect": 0.034252000595571985,
+    "survival_effect": 0.0
+  },
+  "baseline": {
+    "static_return": 601.9432638456734,
+    "reached": 1.0,
+    "changed_return": 692.5414159466596,
+    "control_return": 722.0099907677544,
+    "changed_survival": 1.0,
+    "control_survival": 1.0,
+    "return_effect": -29.468574821094762,
+    "survival_effect": 0.0
+  }
+}

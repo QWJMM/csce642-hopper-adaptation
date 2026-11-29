@@ -1,0 +1,237 @@
+{
+ "args": {
+  "out": "results_wide",
+  "screen": "runs/headroom_2m/wide_gain_mass",
+  "frozen": "runs/headroom_2m/wide_gain_mass",
+  "enclr": "runs/hmlp_enclr",
+  "kl005": "runs/hmlp_kl005",
+  "nokl": "runs/hmlp_nokl",
+  "kl_dir": null,
+  "reference_pairs": [
+   "runs/headroom_2m/wide_gain_mass/analysis_full/phase2_pairs.csv"
+  ],
+  "reference_summaries": [
+   "runs/headroom_2m/wide_gain_mass/analysis_full/gap_summary.md"
+  ],
+  "probe": [],
+  "ablation_history": "",
+  "ablation_frozen": "",
+  "phase3": "",
+  "mac_pairwise": "",
+  "mac_kl": "",
+  "pairs": [
+   "dr:nominal",
+   "rma:dr",
+   "oracle:dr",
+   "oracle:rma",
+   "rma:history_mlp",
+   "rma:hmlp_frozen",
+   "history_mlp:dr",
+   "hmlp_frozen:dr",
+   "hmlp_frozen:history_mlp",
+   "rma_true_z:rma",
+   "rma:rma_const_z",
+   "rma_true_z:rma_const_z"
+  ],
+  "feasibility": "runs/headroom_2m/wide_gain_mass/analysis_full/feasibility.csv",
+  "feasible_threshold": 500.0,
+  "narrow_pairwise": "results_replication/pairwise.csv",
+  "narrow_screen": "runs/screen_hopper",
+  "narrow_frozen": "runs/hmlp_frozen",
+  "upstream": [
+   ".venv/Scripts/python.exe scripts/report/check_completeness.py --root runs/headroom_2m/wide_gain_mass --out results_wide/completeness.md",
+   ".venv/Scripts/python.exe scripts/analyze_gap.py --root runs/headroom_2m/wide_gain_mass --out runs/headroom_2m/wide_gain_mass/analysis_full --import hmlp_frozen=runs/headroom_2m/wide_gain_mass/history_mlp_frozen --methods nominal dr oracle history_mlp hmlp_frozen rma --extra-pairs dr:nominal hmlp_frozen:dr hmlp_frozen:history_mlp rma:hmlp_frozen oracle:dr rma:rma_const_z",
+   ".venv/Scripts/python.exe scripts/diagnose/kl_early_stop.py --out results_wide --screen runs/headroom_2m/wide_gain_mass --frozen runs/headroom_2m/wide_gain_mass"
+  ],
+  "driver": "PYTHON=.venv/Scripts/python.exe bash scripts/report/make_wide_assets.sh",
+  "n_boot": 10000,
+  "bin_size": 20000,
+  "only_phase3": false
+ },
+ "generated": [
+  {
+   "file": "completeness.md",
+   "what": "completeness / config check of every (method, seed) run",
+   "inputs": "runs/headroom_2m/wide_gain_mass/<method>/seed_*/ (model.pt, progress*.csv, eval_*.csv, config.yaml), eval_params.json (scripts/report/check_completeness.py)"
+  },
+  {
+   "file": "main_table.md",
+   "what": "main results table (mean + t CI over seeds, IQM + rliable CI)",
+   "inputs": "runs/headroom_2m/wide_gain_mass/<method>/seed_*/eval_*.csv, runs/headroom_2m/wide_gain_mass/history_mlp_frozen/seed_*/eval_*.csv"
+  },
+  {
+   "file": "main_table.csv",
+   "what": "same, machine readable",
+   "inputs": "runs/headroom_2m/wide_gain_mass/<method>/seed_*/eval_*.csv, runs/headroom_2m/wide_gain_mass/history_mlp_frozen/seed_*/eval_*.csv"
+  },
+  {
+   "file": "pairwise.md",
+   "what": "pairwise seed-level comparisons (Welch / paired t), 4 metrics",
+   "inputs": "runs/headroom_2m/wide_gain_mass, runs/headroom_2m/wide_gain_mass (eval CSVs)"
+  },
+  {
+   "file": "pairwise.csv",
+   "what": "same, machine readable",
+   "inputs": "as above"
+  },
+  {
+   "file": "consistency_check.md",
+   "what": "recomputed pairwise numbers vs existing gap summaries / phase2_pairs.csv",
+   "inputs": "runs\\headroom_2m\\wide_gain_mass\\analysis_full\\phase2_pairs.csv, runs\\headroom_2m\\wide_gain_mass\\analysis_full\\gap_summary.md"
+  },
+  {
+   "file": "normalized_score.md",
+   "what": "normalized score on return with bootstrap interval and denominator check",
+   "inputs": "eval CSVs of all methods (see main_table)"
+  },
+  {
+   "file": "normalized_score.csv",
+   "what": "same, machine readable (includes denominator bootstrap diagnostics)",
+   "inputs": "as above"
+  },
+  {
+   "file": "normalized_score_return_per_step.md",
+   "what": "normalized score on return per step with bootstrap interval and denominator check",
+   "inputs": "eval CSVs of all methods (see main_table)"
+  },
+  {
+   "file": "normalized_score_return_per_step.csv",
+   "what": "same, machine readable (includes denominator bootstrap diagnostics)",
+   "inputs": "as above"
+  },
+  {
+   "file": "pairwise_feasible_only.md",
+   "what": "pairwise comparisons (return, return per step) without the infeasible parameter sets, and side by side with all sets",
+   "inputs": "runs\\headroom_2m\\wide_gain_mass\\analysis_full\\feasibility.csv + eval CSVs"
+  },
+  {
+   "file": "pairwise_feasible_only.csv",
+   "what": "same (feasible sets only), machine readable",
+   "inputs": "runs\\headroom_2m\\wide_gain_mass\\analysis_full\\feasibility.csv + eval CSVs"
+  },
+  {
+   "file": "pairwise_feasible_only_vs_all.csv",
+   "what": "all sets vs feasible only, with direction / significance agreement",
+   "inputs": "runs\\headroom_2m\\wide_gain_mass\\analysis_full\\feasibility.csv + eval CSVs"
+  },
+  {
+   "file": "infeasible_sets.csv",
+   "what": "the removed (infeasible) parameter sets",
+   "inputs": "runs\\headroom_2m\\wide_gain_mass\\analysis_full\\feasibility.csv"
+  },
+  {
+   "file": "fig_learning_curves.png",
+   "what": "learning curves: DR, Oracle, History-MLP, frozen encoder, RMA (+ .pdf)",
+   "inputs": "<root>/<method>/seed_*/progress.csv (+ RMA progress_phase2.csv, config.yaml)"
+  },
+  {
+   "file": "learning_curves.csv",
+   "what": "binned curve values plotted in the learning-curve figure(s)",
+   "inputs": "as above"
+  },
+  {
+   "file": "auc.csv",
+   "what": "area under the training curve per seed (1M / 2M cut-off), mean + t CI over seeds",
+   "inputs": "progress.csv of every method"
+  },
+  {
+   "file": "fig_kl_trigger.png",
+   "what": "actual target_kl early-stop fraction over training, all methods (+ .pdf)",
+   "inputs": "results_wide/kl_early_stop_binned.csv (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop.md",
+   "what": "KL early stopping: per method, per phase, Welch comparisons",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop.csv",
+   "what": "same, method level (mean + t CI over seeds), machine readable",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop_per_seed.csv",
+   "what": "per-seed values for every window",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop_pairs.csv",
+   "what": "Welch comparisons, machine readable",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop_binned.csv",
+   "what": "100k-step bins (plotted in fig_kl_trigger)",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "fig_main_returns.png",
+   "what": "seed-level return and return-per-step of the main methods (+ .pdf)",
+   "inputs": "eval CSVs (as main_table)"
+  },
+  {
+   "file": "comparison_narrow_vs_wide.md",
+   "what": "default vs wide range: main pairwise comparisons (return, return per step) and normalized scores side by side, with direction / significance agreement",
+   "inputs": "results_replication\\pairwise.csv (+ runs/screen_hopper, runs/hmlp_frozen for missing pairs), pairwise.csv, normalized_score*.csv of both builds"
+  },
+  {
+   "file": "comparison_narrow_vs_wide.csv",
+   "what": "same (pairwise part), machine readable",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_narrow_vs_wide.png",
+   "what": "default vs wide range: return per method and difference to DR (+ .pdf)",
+   "inputs": "results_replication\\main_table.csv, main_table.csv, comparison_narrow_vs_wide.csv"
+  },
+  {
+   "file": "narrow_vs_wide_plotted.csv",
+   "what": "values plotted in fig_narrow_vs_wide",
+   "inputs": "as above"
+  },
+  {
+   "file": "captions.md",
+   "what": "caption text of every figure (for the _nocap versions)",
+   "inputs": "generated with the figures"
+  },
+  {
+   "file": "fig_learning_curves_nocap.png",
+   "what": "fig_learning_curves without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_kl_trigger_nocap.png",
+   "what": "fig_kl_trigger without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_main_returns_nocap.png",
+   "what": "fig_main_returns without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_narrow_vs_wide_nocap.png",
+   "what": "fig_narrow_vs_wide without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  }
+ ],
+ "captions": {
+  "fig_learning_curves": "Training returns of the stochastic (sampled-action) policy on randomized dynamics, from progress.csv; these are NOT the deterministic evaluation returns of the main table. Each seed is averaged within 20k-step bins on a common grid; line = mean over seeds, band = t 95% interval over seeds. RMA: the solid curve is phase 1, trained with the TRUE z = mu(e) (privileged), so it is not directly comparable to the other methods; the dotted vertical line marks the end of phase 1 (from config). RMA phase 2 has no training-return record in progress.csv; its separate log (progress_phase2.csv) records returns of the frozen policy acting with DETERMINISTIC mean actions and z_hat (dashed), a different quantity.",
+  "fig_kl_trigger": "Share of PPO iterations that stopped before update_epochs = 10 because approx_kl exceeded target_kl = 0.02, read directly from the logged epochs_done (no inference). Each seed is averaged within 100k-step bins; line = mean over seeds, band = t 95% interval over seeds. RMA: phase 1 only (PPO with the true z); phase 2 is not a PPO update. Whole-run and per-phase values, the approx_kl > target_kl proxy and Welch comparisons are in kl_early_stop.md. All runs use a linearly annealed learning rate (anneal_lr: true; logged rate 3.0e-04 at the first iteration and 3.1e-07 at the last of a 2M-step run), so the decline of the curves towards the end of training coincides with the shrinking update size and should not be read as a change in the methods' behaviour alone.",
+  "fig_main_returns": "Dots: one training seed (mean over 50 parameter sets x 2 deterministic episodes). Black: mean over seeds with t 95% interval. Axes are matplotlib defaults (not truncated for emphasis).",
+  "fig_narrow_vs_wide": "Open markers: default range (results_replication/); filled: wide range (this build). (a) seed-level mean return with t 95% interval over seeds; (b) seed-level difference to DR (DR − Nominal for the first entry) with Welch t 95% interval. Each setting is evaluated on its own 50 parameter sets drawn from its own training range, and the seed counts differ, so absolute returns in (a) are on different evaluation sets; differences in (b) compare methods within one setting. Values: narrow_vs_wide_plotted.csv."
+ },
+ "missing": [
+  "Stochastic-policy training returns of RMA phase 2: not logged in progress.csv (phase 2 logs deterministic-action returns with z_hat in progress_phase2.csv, a different quantity); RMA's 2M AUC is therefore not reported.",
+  "Phase 3: not built (no --phase3 input given for this setting).",
+  "Not built because no input was given for this setting: fig_probe / probe_r2.csv (--probe); fig_ablation / history_ablation.csv (--ablation-history, --ablation-frozen); comparison_mac_vs_windows (--mac-pairwise)."
+ ],
+ "skipped": [
+  "History-MLP variants History-MLP (enc LR 1e-4), History-MLP (target_kl 0.05), History-MLP (no target_kl) (run directories runs\\hmlp_enclr\\history_mlp, runs\\hmlp_kl005\\history_mlp, runs\\hmlp_nokl\\history_mlp do not exist): these variants were only run on an earlier machine; their training-return summaries are in results_kl_variants/. Their rows in normalized_score*, their learning curves (fig_learning_curves_appendix) and their KL values are therefore not part of this build."
+ ],
+ "stats_notes": [
+  "Feasible-only sensitivity: parameter sets with best return over all methods and seeds < 500 (analyze_gap.py rule) are removed before averaging each seed over parameter sets; the intervals are then computed exactly as in pairwise.md.",
+  "Default vs wide range: the two builds' seed-level Welch intervals are put side by side; 'significance same' compares the verdicts (+ / − / n.s.), not the interval widths."
+ ],
+ "command": ".venv/Scripts/python.exe scripts/report/make_report_assets.py --out results_wide --screen runs/headroom_2m/wide_gain_mass --frozen runs/headroom_2m/wide_gain_mass --pairs dr:nominal rma:dr oracle:dr oracle:rma rma:history_mlp rma:hmlp_frozen history_mlp:dr hmlp_frozen:dr hmlp_frozen:history_mlp rma_true_z:rma rma:rma_const_z rma_true_z:rma_const_z --reference-pairs runs/headroom_2m/wide_gain_mass/analysis_full/phase2_pairs.csv --reference-summaries runs/headroom_2m/wide_gain_mass/analysis_full/gap_summary.md --feasibility runs/headroom_2m/wide_gain_mass/analysis_full/feasibility.csv --narrow-pairwise results_replication/pairwise.csv --narrow-screen runs/screen_hopper --narrow-frozen runs/hmlp_frozen --probe --ablation-history '' --ablation-frozen '' --phase3 '' --mac-pairwise '' --mac-kl '' --upstream '.venv/Scripts/python.exe scripts/report/check_completeness.py --root runs/headroom_2m/wide_gain_mass --out results_wide/completeness.md' '.venv/Scripts/python.exe scripts/analyze_gap.py --root runs/headroom_2m/wide_gain_mass --out runs/headroom_2m/wide_gain_mass/analysis_full --import hmlp_frozen=runs/headroom_2m/wide_gain_mass/history_mlp_frozen --methods nominal dr oracle history_mlp hmlp_frozen rma --extra-pairs dr:nominal hmlp_frozen:dr hmlp_frozen:history_mlp rma:hmlp_frozen oracle:dr rma:rma_const_z' '.venv/Scripts/python.exe scripts/diagnose/kl_early_stop.py --out results_wide --screen runs/headroom_2m/wide_gain_mass --frozen runs/headroom_2m/wide_gain_mass' --driver 'PYTHON=.venv/Scripts/python.exe bash scripts/report/make_wide_assets.sh'"
+}

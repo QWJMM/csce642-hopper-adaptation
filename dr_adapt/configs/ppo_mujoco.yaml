@@ -1,0 +1,35 @@
+# PPO hyperparameters. Defaults follow CleanRL's ppo_continuous_action.py (MuJoCo defaults).
+ppo:
+  learning_rate: 3.0e-4
+  num_steps: 2048          # rollout length per env per iteration
+  anneal_lr: true
+  gamma: 0.99
+  gae_lambda: 0.95
+  num_minibatches: 32
+  update_epochs: 10
+  norm_adv: true
+  clip_coef: 0.2
+  clip_vloss: true
+  ent_coef: 0.0
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  # Project default (NOT CleanRL's, which is null): stop the epoch loop once approx_kl > 0.02.
+  # Adopted for ALL methods after num_envs=1 runs showed approx_kl ~0.045 / clipfrac ~0.38 mid-training
+  # and a 3-seed Oracle check improved with it. Disable with `--target-kl none` / TARGET_KL=none.
+  target_kl: 0.02
+  hidden_sizes: [64, 64]
+  # Normalization (CleanRL applies these via gymnasium wrappers; we do it in the training loop
+  # so the statistics can be frozen and saved with the model -- see README "pitfall 3").
+  normalize_obs: true
+  normalize_reward: true
+  obs_clip: 10.0
+  reward_clip: 10.0
+
+run:
+  env_id: HalfCheetah-v5
+  method: dr               # nominal | dr | oracle
+  seed: 1
+  total_steps: 500000
+  num_envs: 1
+  torch_threads: 1         # small MLPs are faster single-threaded; also improves reproducibility
+  torch_deterministic: true

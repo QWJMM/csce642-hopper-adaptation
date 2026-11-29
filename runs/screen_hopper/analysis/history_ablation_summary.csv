@@ -1,0 +1,3 @@
+method,metric,comparison,mean_diff,paired_t_lo,paired_t_hi,seeds_normal_better,n_seeds
+history_mlp,return,normal - zero,-3.325939339630776,-103.36095503190133,96.70907635263976,9,20
+history_mlp,return,normal - shuffled,155.0947742766622,123.58746624338566,186.6020823099388,20,20

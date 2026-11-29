@@ -1,0 +1,22 @@
+{
+  "trained": {
+    "static_return": 740.8441991468221,
+    "reached": 1.0,
+    "changed_return": 609.7379454445244,
+    "control_return": 621.1093208094823,
+    "changed_survival": 1.0,
+    "control_survival": 1.0,
+    "return_effect": -11.371375364957885,
+    "survival_effect": 0.0
+  },
+  "baseline": {
+    "static_return": 711.5457206443461,
+    "reached": 1.0,
+    "changed_return": 614.5408263953094,
+    "control_return": 633.0539952132924,
+    "changed_survival": 1.0,
+    "control_survival": 1.0,
+    "return_effect": -18.513168817983,
+    "survival_effect": 0.0
+  }
+}

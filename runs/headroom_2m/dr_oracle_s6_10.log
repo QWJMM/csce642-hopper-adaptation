@@ -1,0 +1,196 @@
+done: oracle seed 9 (log: runs/headroom_2m/wide_gain_mass/logs/oracle_seed9.log)
+done: oracle seed 10 (log: runs/headroom_2m/wide_gain_mass/logs/oracle_seed10.log)
+done: dr seed 7 (log: runs/headroom_2m/wide_gain_mass/logs/dr_seed7.log)
+done: oracle seed 6 (log: runs/headroom_2m/wide_gain_mass/logs/oracle_seed6.log)
+done: dr seed 8 (log: runs/headroom_2m/wide_gain_mass/logs/dr_seed8.log)
+done: dr seed 6 (log: runs/headroom_2m/wide_gain_mass/logs/dr_seed6.log)
+done: oracle seed 7 (log: runs/headroom_2m/wide_gain_mass/logs/oracle_seed7.log)
+done: dr seed 10 (log: runs/headroom_2m/wide_gain_mass/logs/dr_seed10.log)
+done: oracle seed 8 (log: runs/headroom_2m/wide_gain_mass/logs/oracle_seed8.log)
+done: dr seed 9 (log: runs/headroom_2m/wide_gain_mass/logs/dr_seed9.log)
+# Gap test summary: Hopper-v5 (auto-generated from eval CSVs)
+
+## All parameter sets (IQM over seed x parameter-set cells)
+
+method  n_seeds  n_param_sets    iqm  ci_low  ci_high   mean  nominal_eval_mean
+    dr       10            50 493.00  474.58   511.49 652.95            1531.10
+oracle       10            50 633.92  616.99   652.03 787.44            1527.83
+
+## Decision: IQM(oracle) - IQM(dr), paired bootstrap
+
+- difference: 140.93  (paired bootstrap 95% CI [47.10, 243.80])
+- difference relative to |IQM(dr)|: 0.286  (reported only; not part of the rule)
+- seeds per method (min): 10
+- decision: GAP EXISTS (CI of M5 - M1 is entirely above 0)
+
+## Per-seed mean returns
+
+Mean over parameter sets in each condition (group sizes: min_gain<0.5: 32, min_gain>=0.5: 18); `nominal` = mean over nominal-parameter episodes.
+
+method  seed    all  min_gain<0.5  min_gain>=0.5  nominal
+    dr     1  525.1         417.8          715.9   1171.2
+    dr     2  547.5         483.1          661.9    917.9
+    dr     3  711.5         622.5          869.8   1257.4
+    dr     4  850.0         725.1         1072.0   1882.8
+    dr     5  540.9         456.0          691.8   1415.5
+    dr     6 1000.5         842.9         1280.6   2797.9
+    dr     7  595.9         542.6          690.6   1085.5
+    dr     8  601.9         484.2          811.3   1238.5
+    dr     9  505.4         433.3          633.5    734.9
+    dr    10  650.9         641.1          668.2   2809.5
+oracle     1  797.8         629.8         1096.5   1215.1
+oracle     2  838.2         768.4          962.3   1238.8
+oracle     3  752.7         682.8          877.0   1190.1
+oracle     4  680.9         634.6          763.2   1008.0
+oracle     5  939.1         712.5         1342.0   3070.9
+oracle     6  884.5         688.1         1233.7   1377.0
+oracle     7  659.4         557.7          840.1   1039.3
+oracle     8  854.5         658.2         1203.6   3076.3
+oracle     9  750.6         559.8         1089.7   1060.3
+oracle    10  716.7         605.3          914.8   1002.7
+
+## Failed seeds (seed mean over all parameter sets < 0.5 x median of dr seed means = 299.5)
+
+method  n_seeds  n_failed failed_seeds
+    dr       10         0            -
+oracle       10         0            -
+
+## Seed-level difference: mean(oracle) - mean(dr)
+
+Unit = one training seed's mean return. `boot_*`: percentile bootstrap over seeds; `t_*`: Welch t-interval (NaN with < 2 seeds).
+
+    condition   diff  boot_lo  boot_hi    t_lo   t_hi  n_treatment  n_control preferred_ci
+          all 134.49    21.86   234.67    9.74 259.24           10         10       either
+ min_gain<0.5  84.85   -10.31   170.90  -21.20 190.90           10         10       either
+min_gain>=0.5 222.73    48.83   382.76   33.43 412.02           10         10       either
+      nominal  -3.27  -619.89   676.44 -737.58 731.05           10         10       either
+
+## Feasibility (best return over ALL methods and seeds < 500)
+
+- infeasible parameter sets: **9 / 50**
+
+Gain features of infeasible vs feasible sets:
+
+      sets  n  min_gain_mean  min_gain_max  mean_gain_mean  mass_mean  friction_mean
+infeasible  9           0.21          0.32            0.62       0.82           1.02
+  feasible 41           0.51          1.27            0.85       1.01           1.02
+
+Weakest actuator (argmin gain) among infeasible sets (n_total = all sets with that weakest joint):
+
+weakest_actuator  n_infeasible  n_total
+     thigh_joint             0       17
+       leg_joint             4       16
+      foot_joint             5       17
+
+Infeasible sets:
+
+ param_idx  best_return       best_run  min_gain weakest_actuator_name  mean_gain  mass_scale  friction_scale
+         1       441.70  oracle/seed_8      0.16             leg_joint       0.64        0.77            1.26
+         3       381.79  oracle/seed_2      0.20            foot_joint       0.88        0.83            1.42
+         9       344.03      dr/seed_7      0.26            foot_joint       0.69        0.68            1.40
+        19       493.07  oracle/seed_8      0.32            foot_joint       0.57        0.68            1.09
+        21       461.22  oracle/seed_3      0.27            foot_joint       0.44        0.68            0.83
+        26       384.19 oracle/seed_10      0.12             leg_joint       0.54        0.72            0.66
+        34       350.69  oracle/seed_7      0.15            foot_joint       0.71        0.61            0.59
+        44       476.05  oracle/seed_8      0.24             leg_joint       0.57        1.06            0.92
+        45       477.94  oracle/seed_3      0.14             leg_joint       0.51        1.32            1.05
+
+## Survival (max episode length 1000)
+
+`length` = steps alive; `fall` = fraction of episodes ending before the time limit; `return_per_step` = return / length (reward rate while alive). Mean over seeds of seed-level means.
+
+method     condition  n_seeds  return  length  fall  return_per_step
+    dr           all       10  652.95  233.51  0.98             2.63
+    dr  min_gain<0.5       10  564.86  211.19  0.98             2.53
+    dr min_gain>=0.5       10  809.56  273.18  0.99             2.80
+    dr       nominal       10 1531.10  487.07  0.90             3.14
+oracle           all       10  787.44  271.56  0.97             2.82
+oracle  min_gain<0.5       10  649.71  235.28  0.98             2.68
+oracle min_gain>=0.5       10 1032.29  336.06  0.94             3.07
+oracle       nominal       10 1527.83  467.69  0.83             3.28
+
+Per seed (all parameter sets):
+
+method  seed  return|all  length|all  fall|all  return_per_step|all
+    dr     1      525.12      198.10      1.00                 2.55
+    dr     2      547.46      194.71      1.00                 2.68
+    dr     3      711.55      270.12      1.00                 2.54
+    dr     4      849.98      289.28      0.99                 2.65
+    dr     5      540.88      197.73      0.97                 2.52
+    dr     6     1000.47      341.49      0.93                 2.72
+    dr     7      595.86      213.64      1.00                 2.68
+    dr     8      601.94      205.66      1.00                 2.74
+    dr     9      505.40      170.62      1.00                 2.82
+    dr    10      650.86      253.73      0.95                 2.35
+oracle     1      797.84      270.40      0.96                 2.87
+oracle     2      838.20      286.60      0.98                 2.86
+oracle     3      752.70      270.66      0.97                 2.81
+oracle     4      680.88      232.73      0.99                 2.85
+oracle     5      939.12      320.43      0.89                 2.81
+oracle     6      884.51      310.08      0.92                 2.84
+oracle     7      659.35      224.69      1.00                 2.84
+oracle     8      854.51      297.16      0.96                 2.74
+oracle     9      750.60      249.89      0.98                 2.82
+oracle    10      716.68      252.92      1.00                 2.77
+
+Seed-level difference oracle - dr (Welch t):
+
+    condition          metric   diff    t_lo   t_hi  n_treatment  n_control
+          all          return 134.49    9.74 259.24           10         10
+          all          length  38.05   -4.02  80.12           10         10
+          all            fall  -0.02   -0.05   0.01           10         10
+          all return_per_step   0.19    0.09   0.29           10         10
+ min_gain<0.5          return  84.85  -21.20 190.90           10         10
+ min_gain<0.5          length  24.08  -13.92  62.08           10         10
+ min_gain<0.5            fall  -0.00   -0.03   0.02           10         10
+ min_gain<0.5 return_per_step   0.15    0.06   0.24           10         10
+min_gain>=0.5          return 222.73   33.43 412.02           10         10
+min_gain>=0.5          length  62.88   -0.50 126.26           10         10
+min_gain>=0.5            fall  -0.05   -0.11   0.01           10         10
+min_gain>=0.5 return_per_step   0.27    0.14   0.40           10         10
+      nominal          return  -3.27 -737.58 731.05           10         10
+      nominal          length -19.38 -250.07 211.31           10         10
+      nominal            fall  -0.07   -0.34   0.20           10         10
+      nominal return_per_step   0.14    0.04   0.24           10         10
+
+Reading: a large `length` gain with an unchanged `return_per_step` means the advantage comes from falling less; an unchanged `length` with a higher `return_per_step` means running faster while alive.
+
+## Convergence (training curves, stochastic policy)
+
+`slope_per_1M`: least-squares slope of the training episodic return over the last 20% of steps (return per 1M steps), t-interval over seeds. `tail_diff`: mean of the last 10% minus the 10% before it.
+
+method  n_seeds  final_return(last10%)  slope_per_1M  slope_t_lo  slope_t_hi  slope_rel_%_per_1M  seeds_slope>0  tail_diff(last10%-prev10%)  tail_t_lo  tail_t_hi
+    dr       10                 740.60        -33.09     -252.50      186.32               -4.47              5                       -2.49     -48.63      43.66
+oracle       10                 879.28         85.87      -79.37      251.11                9.77              7                       12.68     -28.11      53.47
+
+## Split by weakest actuator gain (threshold 0.5), IQM
+
+Method rows: IQM with rliable CI. Difference row: IQM difference with paired bootstrap CI.
+
+        group  n_param_sets       row  value  ci_low  ci_high    mean
+ min_gain<0.5            32        dr 415.68  399.97   432.02  564.86
+ min_gain<0.5            32    oracle 517.86  503.47   534.13  649.71
+ min_gain<0.5            32 oracle-dr 102.18   30.20   196.87     NaN
+min_gain>=0.5            18        dr 654.85  610.42   703.48  809.56
+min_gain>=0.5            18    oracle 873.65  825.94   925.11 1032.29
+min_gain>=0.5            18 oracle-dr 218.80   35.78   438.85     NaN
+
+### How the intervals differ
+
+- **rliable IQM CI (per method)**: stratified bootstrap -- resamples *seeds within each parameter
+  set*; parameter sets are fixed. Measures seed variability of the IQM only. Zero width with 1 seed.
+- **Paired bootstrap CI of IQM(M5) - IQM(M1)** (decision rule): resamples seeds independently per
+  method AND parameter sets jointly for both methods (both were evaluated on the same sets). Its
+  width reflects seed variability *and* which parameter sets happened to be drawn. With few seeds
+  and 50 sets, the 50 sets can make it look narrow even when seeds disagree strongly.
+- **Seed-level CIs** (per_seed / seed_level_diff): each seed is first averaged over parameter sets,
+  so the unit of analysis is the training seed (n = number of seeds). Bootstrap resamples seeds
+  within each method; the Welch t-interval assumes approximately normal seed means with unequal
+  variances. These answer "would a new training seed show the same gap?" and are usually the
+  widest; they are the most honest summary when seeds differ a lot.
+- **Small-n caveat**: with very few seeds the percentile bootstrap is too narrow (with n = 2 a
+  resample can only take 3 distinct means). Below roughly 5-10 seeds per method, prefer the Welch
+  t-interval; the two should roughly agree once n is larger.
+
+
+figures and tables in runs\headroom_2m\wide_gain_mass\analysis

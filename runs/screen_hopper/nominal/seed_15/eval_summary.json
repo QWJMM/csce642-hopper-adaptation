@@ -1,0 +1,15 @@
+{
+  "method": "nominal",
+  "seed": 15,
+  "env_id": "Hopper-v5",
+  "n_params": 50,
+  "episodes_per_param": 2,
+  "max_episode_steps": 1000,
+  "train_range_mean_return": 529.5881326162212,
+  "train_range_median_return": 353.2771753601691,
+  "nominal_mean_return": 3631.736643540354,
+  "train_range_mean_length": 184.73,
+  "train_range_fall_rate": 0.96,
+  "nominal_mean_length": 1000.0,
+  "nominal_fall_rate": 0.0
+}

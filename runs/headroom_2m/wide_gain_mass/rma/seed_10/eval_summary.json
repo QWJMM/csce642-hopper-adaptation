@@ -1,0 +1,61 @@
+{
+  "method": "rma",
+  "seed": 10,
+  "env_id": "Hopper-v5",
+  "n_params": 50,
+  "episodes_per_param": 2,
+  "max_episode_steps": 1000,
+  "true_z": {
+    "train_range_mean_return": 721.0720226309531,
+    "train_range_median_return": 638.9365197895535,
+    "nominal_mean_return": 1248.6333596534457,
+    "train_range_mean_length": 247.71,
+    "train_range_fall_rate": 0.98,
+    "nominal_mean_length": 360.8,
+    "nominal_fall_rate": 1.0
+  },
+  "const_z": {
+    "train_range_mean_return": 554.2282506181687,
+    "train_range_median_return": 404.5603657858835,
+    "nominal_mean_return": 1248.6333596534457,
+    "train_range_mean_length": 181.7,
+    "train_range_fall_rate": 1.0,
+    "nominal_mean_length": 360.8,
+    "nominal_fall_rate": 1.0
+  },
+  "zhat_mse_mean": 0.22534937754739173,
+  "zhat_error_by_dim": {
+    "z0_sq": 0.16467631700670216,
+    "z1_sq": 0.1810347246703203,
+    "z2_sq": 0.2011426242538558,
+    "z3_sq": 0.43776702118603683,
+    "z4_sq": 0.34575725789368217,
+    "z5_sq": 0.2163553615370137,
+    "z6_sq": 0.14744349273439425,
+    "z7_sq": 0.10861822188389578,
+    "gain_thigh_joint_sq": 0.06554644992437977,
+    "gain_thigh_joint_probe_floor_sq": 0.003185866219460466,
+    "gain_leg_joint_sq": 0.07685022670028169,
+    "gain_leg_joint_probe_floor_sq": 0.0016697043839745387,
+    "gain_foot_joint_sq": 0.041649156311743825,
+    "gain_foot_joint_probe_floor_sq": 0.0016607283858157244,
+    "mass_sq": 0.175512309896395,
+    "mass_probe_floor_sq": 0.0021562947375525126,
+    "friction_sq": 0.1009390124995844,
+    "friction_probe_floor_sq": 0.00208304288358248
+  },
+  "probe_r2": {
+    "gain_thigh_joint": 0.9916791319847107,
+    "gain_leg_joint": 0.9939715266227722,
+    "gain_foot_joint": 0.995197594165802,
+    "mass": 0.9910744428634644,
+    "friction": 0.9917541742324829
+  },
+  "train_range_mean_return": 703.7371296039607,
+  "train_range_median_return": 517.3694157290066,
+  "nominal_mean_return": 849.716494839111,
+  "train_range_mean_length": 236.1,
+  "train_range_fall_rate": 0.98,
+  "nominal_mean_length": 251.0,
+  "nominal_fall_rate": 1.0
+}

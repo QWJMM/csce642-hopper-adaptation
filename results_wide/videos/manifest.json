@@ -1,0 +1,787 @@
+{
+ "root": "runs\\headroom_2m\\wide_gain_mass",
+ "env_id": "Hopper-v5",
+ "eval_seed": 20260923,
+ "frame_skip": 4,
+ "fps": 31.25,
+ "slow_factor": 0.25,
+ "slow_frame_skip": 1,
+ "seeds": {
+  "dr": 7,
+  "rma": 7,
+  "oracle": 3
+ },
+ "seed_means": {
+  "dr": {
+   "1": 525.122631860876,
+   "2": 547.4557033365604,
+   "3": 711.5457206443461,
+   "4": 849.9814234560406,
+   "5": 540.880453383867,
+   "6": 1000.473735623372,
+   "7": 595.8575864545178,
+   "8": 601.9432638456735,
+   "9": 505.4006733179896,
+   "10": 650.8553979883015
+  },
+  "rma": {
+   "1": 681.8416518048662,
+   "2": 553.2831766868501,
+   "3": 803.0015459076435,
+   "4": 792.6445833956369,
+   "5": 804.6686177797127,
+   "6": 837.6760730609749,
+   "7": 710.3218207948102,
+   "8": 783.3233832708693,
+   "9": 674.6765422767844,
+   "10": 703.737129603961
+  },
+  "oracle": {
+   "1": 797.8352766472193,
+   "2": 838.1982356379343,
+   "3": 752.7028336950757,
+   "4": 680.8793803263856,
+   "5": 939.1193750945416,
+   "6": 884.5131227660598,
+   "7": 659.3523857165909,
+   "8": 854.5062927149874,
+   "9": 750.5997682878541,
+   "10": 716.6847816425156
+  }
+ },
+ "sets": {
+  "typical": 15,
+  "largest_gap": 32,
+  "failure": 9
+ },
+ "infeasible": [
+  1,
+  3,
+  9,
+  19,
+  21,
+  26,
+  34,
+  44
+ ],
+ "feasibility_methods": [
+  "nominal",
+  "dr",
+  "oracle",
+  "history_mlp",
+  "hmlp_frozen",
+  "rma",
+  "rma_true_z",
+  "rma_const_z"
+ ],
+ "clips": {
+  "typical_dr_rma_oracle": {
+   "kind": "typical",
+   "param_idx": 15,
+   "params": {
+    "gains": [
+     1.3793776304159178,
+     0.4641572763162306,
+     1.0421565358326097
+    ],
+    "mass_scale": 1.1208403074613447,
+    "friction_scale": 0.8684906015321002
+   },
+   "episode_seed": 20275923,
+   "oracle_minus_dr_mean": 74.31438195020382,
+   "best_return_all_runs": 3164.346334713555,
+   "infeasible": false,
+   "ten_seed_means": {
+    "dr": 1260.2386885689489,
+    "rma": 1519.5880891106267,
+    "oracle": 1334.5530705191527
+   },
+   "caption": "Single episode. On this parameter set the 10-seed mean returns are DR 1260.2, RMA 1519.6, Oracle 1334.6 (Oracle \u2212 DR = +74.3); the ranking of the methods in this episode is the reverse of the 10-seed average.",
+   "gif": {
+    "frame_step": 3,
+    "colors": 128,
+    "width": 480
+   },
+   "slow_scale": 1.0,
+   "episodes": [
+    {
+     "method": "dr",
+     "seed": 7,
+     "return": 1933.2772177614506,
+     "length": 598,
+     "fell": true
+    },
+    {
+     "method": "rma",
+     "seed": 7,
+     "return": 1030.2621452408641,
+     "length": 320,
+     "fell": true
+    },
+    {
+     "method": "oracle",
+     "seed": 3,
+     "return": 1188.6525805162155,
+     "length": 364,
+     "fell": true
+    }
+   ],
+   "strip": [
+    {
+     "row": "DR",
+     "col": 0,
+     "step": 0,
+     "label": "t = 0"
+    },
+    {
+     "row": "DR",
+     "col": 1,
+     "step": 120,
+     "label": "t = 120"
+    },
+    {
+     "row": "DR",
+     "col": 2,
+     "step": 239,
+     "label": "t = 239"
+    },
+    {
+     "row": "DR",
+     "col": 3,
+     "step": 359,
+     "label": "t = 359"
+    },
+    {
+     "row": "DR",
+     "col": 4,
+     "step": 478,
+     "label": "t = 478"
+    },
+    {
+     "row": "DR",
+     "col": 5,
+     "step": 598,
+     "label": "t = 598 (fell)"
+    },
+    {
+     "row": "RMA",
+     "col": 0,
+     "step": 0,
+     "label": "t = 0"
+    },
+    {
+     "row": "RMA",
+     "col": 1,
+     "step": 64,
+     "label": "t = 64"
+    },
+    {
+     "row": "RMA",
+     "col": 2,
+     "step": 128,
+     "label": "t = 128"
+    },
+    {
+     "row": "RMA",
+     "col": 3,
+     "step": 192,
+     "label": "t = 192"
+    },
+    {
+     "row": "RMA",
+     "col": 4,
+     "step": 256,
+     "label": "t = 256"
+    },
+    {
+     "row": "RMA",
+     "col": 5,
+     "step": 320,
+     "label": "t = 320 (fell)"
+    },
+    {
+     "row": "Oracle",
+     "col": 0,
+     "step": 0,
+     "label": "t = 0"
+    },
+    {
+     "row": "Oracle",
+     "col": 1,
+     "step": 73,
+     "label": "t = 73"
+    },
+    {
+     "row": "Oracle",
+     "col": 2,
+     "step": 146,
+     "label": "t = 146"
+    },
+    {
+     "row": "Oracle",
+     "col": 3,
+     "step": 218,
+     "label": "t = 218"
+    },
+    {
+     "row": "Oracle",
+     "col": 4,
+     "step": 291,
+     "label": "t = 291"
+    },
+    {
+     "row": "Oracle",
+     "col": 5,
+     "step": 364,
+     "label": "t = 364 (fell)"
+    }
+   ]
+  },
+  "largest_gap_dr_rma_oracle": {
+   "kind": "largest_gap",
+   "param_idx": 32,
+   "params": {
+    "gains": [
+     0.5922914129771366,
+     0.9790056947460448,
+     0.6228436213058721
+    ],
+    "mass_scale": 0.9490901943893727,
+    "friction_scale": 0.9544482745991392
+   },
+   "episode_seed": 20292923,
+   "oracle_minus_dr_mean": 767.9294973482632,
+   "best_return_all_runs": 2927.636735326195,
+   "infeasible": false,
+   "ten_seed_means": {
+    "dr": 821.314817988277,
+    "rma": 1531.1495972701769,
+    "oracle": 1589.2443153365402
+   },
+   "caption": "Single episode. The selected Oracle seed falls at t = 331; RMA lasts until the time limit in this episode. On this parameter set the 10-seed mean returns are DR 821.3, RMA 1531.1, Oracle 1589.2 (Oracle \u2212 DR = +767.9). Do not use this single episode to compare RMA with Oracle.",
+   "gif": {
+    "frame_step": 3,
+    "colors": 128,
+    "width": 480
+   },
+   "slow_scale": 1.0,
+   "episodes": [
+    {
+     "method": "dr",
+     "seed": 7,
+     "return": 716.3797846027865,
+     "length": 262,
+     "fell": true
+    },
+    {
+     "method": "rma",
+     "seed": 7,
+     "return": 2515.8681296556224,
+     "length": 1000,
+     "fell": false
+    },
+    {
+     "method": "oracle",
+     "seed": 3,
+     "return": 915.5144983862294,
+     "length": 331,
+     "fell": true
+    }
+   ],
+   "strip": [
+    {
+     "row": "DR",
+     "col": 0,
+     "step": 0,
+     "label": "t = 0"
+    },
+    {
+     "row": "DR",
+     "col": 1,
+     "step": 52,
+     "label": "t = 52"
+    },
+    {
+     "row": "DR",
+     "col": 2,
+     "step": 105,
+     "label": "t = 105"
+    },
+    {
+     "row": "DR",
+     "col": 3,
+     "step": 157,
+     "label": "t = 157"
+    },
+    {
+     "row": "DR",
+     "col": 4,
+     "step": 210,
+     "label": "t = 210"
+    },
+    {
+     "row": "DR",
+     "col": 5,
+     "step": 262,
+     "label": "t = 262 (fell)"
+    },
+    {
+     "row": "RMA",
+     "col": 0,
+     "step": 0,
+     "label": "t = 0"
+    },
+    {
+     "row": "RMA",
+     "col": 1,
+     "step": 200,
+     "label": "t = 200"
+    },
+    {
+     "row": "RMA",
+     "col": 2,
+     "step": 400,
+     "label": "t = 400"
+    },
+    {
+     "row": "RMA",
+     "col": 3,
+     "step": 600,
+     "label": "t = 600"
+    },
+    {
+     "row": "RMA",
+     "col": 4,
+     "step": 800,
+     "label": "t = 800"
+    },
+    {
+     "row": "RMA",
+     "col": 5,
+     "step": 1000,
+     "label": "t = 1000"
+    },
+    {
+     "row": "Oracle",
+     "col": 0,
+     "step": 0,
+     "label": "t = 0"
+    },
+    {
+     "row": "Oracle",
+     "col": 1,
+     "step": 66,
+     "label": "t = 66"
+    },
+    {
+     "row": "Oracle",
+     "col": 2,
+     "step": 132,
+     "label": "t = 132"
+    },
+    {
+     "row": "Oracle",
+     "col": 3,
+     "step": 199,
+     "label": "t = 199"
+    },
+    {
+     "row": "Oracle",
+     "col": 4,
+     "step": 265,
+     "label": "t = 265"
+    },
+    {
+     "row": "Oracle",
+     "col": 5,
+     "step": 331,
+     "label": "t = 331 (fell)"
+    }
+   ]
+  },
+  "failure_dr_rma_oracle": {
+   "kind": "failure",
+   "param_idx": 9,
+   "params": {
+    "gains": [
+     1.1724147024464386,
+     0.6277061701845651,
+     0.2640924313193119
+    ],
+    "mass_scale": 0.6774001715408114,
+    "friction_scale": 1.4038781863603738
+   },
+   "episode_seed": 20269923,
+   "oracle_minus_dr_mean": 2.346042584543966,
+   "best_return_all_runs": 344.3888505881305,
+   "infeasible": true,
+   "ten_seed_means": {
+    "dr": 327.06520845627495,
+    "rma": 330.52107117908116,
+    "oracle": 329.4112510408189
+   },
+   "caption": "Single episode on an infeasible parameter set (best return of any method and seed: 344.4 < 500). 10-seed mean returns on this set: DR 327.1, RMA 330.5, Oracle 329.4.",
+   "gif": {
+    "frame_step": 3,
+    "colors": 128,
+    "width": 480
+   },
+   "slow_scale": 1.0,
+   "episodes": [
+    {
+     "method": "dr",
+     "seed": 7,
+     "return": 345.23564963333877,
+     "length": 141,
+     "fell": true
+    },
+    {
+     "method": "rma",
+     "seed": 7,
+     "return": 332.7560913960553,
+     "length": 135,
+     "fell": true
+    },
+    {
+     "method": "oracle",
+     "seed": 3,
+     "return": 333.22660170011494,
+     "length": 144,
+     "fell": true
+    }
+   ],
+   "strip": [
+    {
+     "row": "DR",
+     "col": 0,
+     "step": 0,
+     "label": "t = 0"
+    },
+    {
+     "row": "DR",
+     "col": 1,
+     "step": 28,
+     "label": "t = 28"
+    },
+    {
+     "row": "DR",
+     "col": 2,
+     "step": 56,
+     "label": "t = 56"
+    },
+    {
+     "row": "DR",
+     "col": 3,
+     "step": 85,
+     "label": "t = 85"
+    },
+    {
+     "row": "DR",
+     "col": 4,
+     "step": 113,
+     "label": "t = 113"
+    },
+    {
+     "row": "DR",
+     "col": 5,
+     "step": 141,
+     "label": "t = 141 (fell)"
+    },
+    {
+     "row": "RMA",
+     "col": 0,
+     "step": 0,
+     "label": "t = 0"
+    },
+    {
+     "row": "RMA",
+     "col": 1,
+     "step": 27,
+     "label": "t = 27"
+    },
+    {
+     "row": "RMA",
+     "col": 2,
+     "step": 54,
+     "label": "t = 54"
+    },
+    {
+     "row": "RMA",
+     "col": 3,
+     "step": 81,
+     "label": "t = 81"
+    },
+    {
+     "row": "RMA",
+     "col": 4,
+     "step": 108,
+     "label": "t = 108"
+    },
+    {
+     "row": "RMA",
+     "col": 5,
+     "step": 135,
+     "label": "t = 135 (fell)"
+    },
+    {
+     "row": "Oracle",
+     "col": 0,
+     "step": 0,
+     "label": "t = 0"
+    },
+    {
+     "row": "Oracle",
+     "col": 1,
+     "step": 29,
+     "label": "t = 29"
+    },
+    {
+     "row": "Oracle",
+     "col": 2,
+     "step": 58,
+     "label": "t = 58"
+    },
+    {
+     "row": "Oracle",
+     "col": 3,
+     "step": 86,
+     "label": "t = 86"
+    },
+    {
+     "row": "Oracle",
+     "col": 4,
+     "step": 115,
+     "label": "t = 115"
+    },
+    {
+     "row": "Oracle",
+     "col": 5,
+     "step": 144,
+     "label": "t = 144 (fell)"
+    }
+   ]
+  },
+  "abrupt_change_rma": {
+   "kind": "abrupt_change",
+   "params": {
+    "gains": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mass_scale": 1.0,
+    "friction_scale": 1.0
+   },
+   "change": {
+    "t": 150,
+    "joint": "leg_joint",
+    "value": 0.3,
+    "freeze_s": 1.0,
+    "banner": "leg motor weakened: gain 1.0 \u2192 0.3"
+   },
+   "episode_seed": 20260930,
+   "seed": 7,
+   "probe_r2_leg": 0.9897154569625854,
+   "caption": "The fall at t = 328 also happens without the change (same model, same episode seed); this clip only shows how the estimate changes. The fall times of the two panels come from single episodes and cannot be used to compare methods. The estimate rises again (from about 0.2 at t\u2248285 to about 0.54 at t=327) in the last ~40 steps before the fall; we have not tested the cause.",
+   "gif": {
+    "frame_step": 3,
+    "colors": 128,
+    "width": 480
+   },
+   "slow_scale": 1.0,
+   "episodes": [
+    {
+     "method": "rma",
+     "seed": 7,
+     "return": 1085.9055253104295,
+     "length": 328,
+     "fell": true
+    },
+    {
+     "method": "rma_const_z",
+     "seed": 7,
+     "return": 1275.7151634956729,
+     "length": 379,
+     "fell": true
+    }
+   ],
+   "controls_without_change": [
+    {
+     "method": "rma",
+     "control_return": 1090.4379400040866,
+     "eval_nominal_return": 1090.4379400040866,
+     "control_length": 328,
+     "control_fell": true,
+     "eval_nominal_length": 328,
+     "match": true,
+     "identical_before_change": true
+    },
+    {
+     "method": "rma_const_z",
+     "control_return": 1247.79369869389,
+     "eval_nominal_return": 1247.79369869389,
+     "control_length": 371,
+     "control_fell": true,
+     "eval_nominal_length": 371,
+     "match": true,
+     "identical_before_change": true
+    }
+   ],
+   "strip": [
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 0,
+     "step": 100,
+     "label": "t = 100"
+    },
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 1,
+     "step": 150,
+     "label": "t = 150"
+    },
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 2,
+     "step": 200,
+     "label": "t = 200"
+    },
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 3,
+     "step": 300,
+     "label": "t = 300"
+    },
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 4,
+     "step": 328,
+     "label": "t = 328 (fell)"
+    },
+    {
+     "row": "RMA (fixed nominal z)",
+     "col": 0,
+     "step": 100,
+     "label": "t = 100"
+    },
+    {
+     "row": "RMA (fixed nominal z)",
+     "col": 1,
+     "step": 150,
+     "label": "t = 150"
+    },
+    {
+     "row": "RMA (fixed nominal z)",
+     "col": 2,
+     "step": 200,
+     "label": "t = 200"
+    },
+    {
+     "row": "RMA (fixed nominal z)",
+     "col": 3,
+     "step": 300,
+     "label": "t = 300"
+    },
+    {
+     "row": "RMA (fixed nominal z)",
+     "col": 4,
+     "step": 379,
+     "label": "t = 379 (fell)"
+    }
+   ],
+   "leg_gain_estimate_at": {
+    "149": 1.1489797830581665,
+    "200": 0.18697065711021424,
+    "300": 0.2124820053577423
+   }
+  },
+  "abrupt_change_rma_single": {
+   "kind": "abrupt_change_single",
+   "params": {
+    "gains": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "mass_scale": 1.0,
+    "friction_scale": 1.0
+   },
+   "change": {
+    "t": 150,
+    "joint": "leg_joint",
+    "value": 0.3,
+    "freeze_s": 1.0,
+    "banner": "leg motor weakened: gain 1.0 \u2192 0.3"
+   },
+   "episode_seed": 20260930,
+   "seed": 7,
+   "probe_r2_leg": 0.9897154569625854,
+   "caption": "The fall at t = 328 also happens without the change (same model, same episode seed); this clip only shows how the estimate changes. The estimate rises again (from about 0.2 at t\u2248285 to about 0.54 at t=327) in the last ~40 steps before the fall; we have not tested the cause.",
+   "gif": {
+    "frame_step": 3,
+    "colors": 128,
+    "width": 720
+   },
+   "slow_scale": 1.0,
+   "episodes": [
+    {
+     "method": "rma",
+     "seed": 7,
+     "return": 1085.9055253104295,
+     "length": 328,
+     "fell": true
+    }
+   ],
+   "controls_without_change": [
+    {
+     "method": "rma",
+     "control_return": 1090.4379400040866,
+     "eval_nominal_return": 1090.4379400040866,
+     "control_length": 328,
+     "control_fell": true,
+     "eval_nominal_length": 328,
+     "match": true,
+     "identical_before_change": true
+    }
+   ],
+   "strip": [
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 0,
+     "step": 100,
+     "label": "t = 100"
+    },
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 1,
+     "step": 150,
+     "label": "t = 150"
+    },
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 2,
+     "step": 200,
+     "label": "t = 200"
+    },
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 3,
+     "step": 300,
+     "label": "t = 300"
+    },
+    {
+     "row": "RMA (online \u1e91)",
+     "col": 4,
+     "step": 328,
+     "label": "t = 328 (fell)"
+    }
+   ],
+   "leg_gain_estimate_at": {
+    "149": 1.1489797830581665,
+    "200": 0.18697065711021424,
+    "300": 0.2124820053577423
+   }
+  }
+ },
+ "command": "PYTHON=.venv/Scripts/python.exe bash scripts/report/make_videos.sh"
+}

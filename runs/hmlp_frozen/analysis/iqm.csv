@@ -1,0 +1,2 @@
+method,n_seeds,n_param_sets,iqm,ci_low,ci_high,mean,nominal_eval_mean
+history_mlp_frozen,20,50,672.5855328178571,651.4128044711122,695.1166259539665,832.900332318626,1501.7781224193309

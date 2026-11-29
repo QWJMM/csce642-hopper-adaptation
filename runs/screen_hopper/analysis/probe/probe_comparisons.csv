@@ -1,0 +1,5 @@
+comparison,test,diff,lo,hi,n
+hmlp_actor - random_enc,paired t (same seeds),-0.0017468179282351174,-0.0093785046622279,0.005884868805757666,20
+rma_zhat - hmlp_actor,Welch t (different models),0.686510485036825,0.6558135308285684,0.7172074392450816,20 vs 20
+raw_history - hmlp_actor,paired t (same seeds),0.12392324333283562,0.10767514209479037,0.14017134457088087,20
+rma_raw_history - raw_history,Welch t (different models),0.17596284752228256,0.13975570239964583,0.2121699926449193,20 vs 20

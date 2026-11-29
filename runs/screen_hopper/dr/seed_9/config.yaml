@@ -1,0 +1,70 @@
+ppo:
+  learning_rate: 0.0003
+  num_steps: 2048
+  anneal_lr: true
+  gamma: 0.99
+  gae_lambda: 0.95
+  num_minibatches: 32
+  update_epochs: 10
+  norm_adv: true
+  clip_coef: 0.2
+  clip_vloss: true
+  ent_coef: 0.0
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  target_kl: 0.02
+  hidden_sizes:
+  - 64
+  - 64
+  normalize_obs: true
+  normalize_reward: true
+  obs_clip: 10.0
+  reward_clip: 10.0
+run:
+  env_id: Hopper-v5
+  method: dr
+  seed: 9
+  total_steps: 2000000
+  num_envs: 1
+  torch_threads: 1
+  torch_deterministic: true
+randomization:
+  gain_range:
+  - 0.3
+  - 1.3
+  mass_range:
+  - 0.7
+  - 1.3
+  friction_range:
+  - 0.5
+  - 1.5
+eval:
+  n_params: 50
+  eval_seed: 20260923
+  episodes_per_param: 2
+  nominal_episodes: 10
+history:
+  length: 50
+  latent_dim: 8
+  embed_dim: 32
+  channels: 32
+  conv_impl: im2col
+  encoder_lr: null
+rma:
+  mu_hidden:
+  - 64
+  - 64
+  phase2_steps: 500000
+  phase2_batch_steps: 2048
+  phase2_epochs: 5
+  phase2_minibatch: 256
+  phase2_lr: 0.001
+  phase2_action: mean
+  phase2_buffer_rounds: 8
+provenance:
+  started: '2026-09-28 22:31:58'
+  python: 3.12.10
+  torch: 2.14.0+cpu
+  gymnasium: 1.3.0
+  mujoco: 3.14.0
+  numpy: 2.5.3

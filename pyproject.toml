@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dr_adapt"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+# only for scripts/report/render_rollouts.py (videos / GIFs); install with: pip install -e ".[video]"
+video = ["imageio>=2.30", "imageio-ffmpeg>=0.5", "pillow>=10"]
+
+[tool.setuptools.packages.find]
+include = ["dr_adapt*"]
+
+[tool.setuptools.package-data]
+dr_adapt = ["configs/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: long-running smoke tests (run with --runslow)"]

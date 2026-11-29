@@ -1,0 +1,76 @@
+actuator_drop:
+  actuators:
+  - thigh_joint
+  - leg_joint
+  - foot_joint
+  multiplier_range:
+  - 0.2
+  - 0.6
+  probability: 0.5
+  script_sha256: b7c49b90cf5bc4fc7d2b757a8893eaa1cab6fbb46b4fa6ec6acb66c3fcc35397
+  step_range:
+  - 50
+  - 140
+eval:
+  episodes_per_param: 2
+  eval_seed: 20260923
+  n_params: 50
+  nominal_episodes: 10
+history:
+  channels: 32
+  conv_impl: im2col
+  embed_dim: 32
+  encoder_lr: null
+  latent_dim: 8
+  length: 50
+ppo:
+  anneal_lr: true
+  clip_coef: 0.2
+  clip_vloss: true
+  ent_coef: 0.0
+  gae_lambda: 0.95
+  gamma: 0.99
+  hidden_sizes:
+  - 64
+  - 64
+  learning_rate: 0.0003
+  max_grad_norm: 0.5
+  norm_adv: true
+  normalize_obs: true
+  normalize_reward: true
+  num_minibatches: 32
+  num_steps: 2048
+  obs_clip: 10.0
+  reward_clip: 10.0
+  target_kl: 0.02
+  update_epochs: 10
+  vf_coef: 0.5
+randomization:
+  friction_range:
+  - 0.5
+  - 1.5
+  gain_range:
+  - 0.1
+  - 1.5
+  mass_range:
+  - 0.5
+  - 1.5
+rma:
+  mu_hidden:
+  - 64
+  - 64
+  phase2_action: mean
+  phase2_batch_steps: 2048
+  phase2_buffer_rounds: 8
+  phase2_epochs: 5
+  phase2_lr: 0.001
+  phase2_minibatch: 256
+  phase2_steps: 500000
+run:
+  env_id: Hopper-v5
+  method: dr
+  num_envs: 1
+  seed: 7
+  torch_deterministic: true
+  torch_threads: 1
+  total_steps: 2000000

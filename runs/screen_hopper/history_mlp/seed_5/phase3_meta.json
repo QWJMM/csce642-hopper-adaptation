@@ -1,0 +1,55 @@
+{
+  "extrap": {
+    "settings": {
+      "episodes": 10,
+      "seed_base": 777000
+    },
+    "conditions": [
+      "nominal",
+      "gain_thigh_joint=0.1",
+      "gain_thigh_joint=0.2",
+      "gain_leg_joint=0.1",
+      "gain_leg_joint=0.2",
+      "gain_foot_joint=0.1",
+      "gain_foot_joint=0.2",
+      "mass=0.5",
+      "mass=1.5",
+      "friction=0.3",
+      "friction=2.0"
+    ]
+  },
+  "change": {
+    "300": {
+      "settings": {
+        "episodes": 10,
+        "t0": 300,
+        "change_value": 0.3,
+        "seed_base": 777000,
+        "within": 200,
+        "control": true
+      },
+      "conditions": [
+        "thigh_joint->0.3@300",
+        "leg_joint->0.3@300",
+        "foot_joint->0.3@300"
+      ]
+    },
+    "150": {
+      "settings": {
+        "episodes": 10,
+        "t0": 150,
+        "change_value": 0.3,
+        "seed_base": 777000,
+        "within": 200,
+        "control": true
+      },
+      "conditions": [
+        "thigh_joint->0.3@150",
+        "leg_joint->0.3@150",
+        "foot_joint->0.3@150"
+      ]
+    }
+  },
+  "method": "history_mlp",
+  "seed": 5
+}

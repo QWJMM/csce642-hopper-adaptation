@@ -1,0 +1,15 @@
+{
+  "method": "history_mlp",
+  "seed": 13,
+  "env_id": "Hopper-v5",
+  "n_params": 50,
+  "episodes_per_param": 2,
+  "max_episode_steps": 1000,
+  "train_range_mean_return": 617.729344675296,
+  "train_range_median_return": 490.3614352168546,
+  "nominal_mean_return": 1459.1326449699714,
+  "train_range_mean_length": 215.98,
+  "train_range_fall_rate": 1.0,
+  "nominal_mean_length": 438.2,
+  "nominal_fall_rate": 1.0
+}

@@ -1,0 +1,6 @@
+param,probe_r2
+gain_thigh_joint,0.99358493
+gain_leg_joint,0.99170655
+gain_foot_joint,0.99211806
+mass,0.98987585
+friction,0.9934469

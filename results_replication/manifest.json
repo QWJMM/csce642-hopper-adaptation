@@ -1,0 +1,218 @@
+{
+ "args": {
+  "out": "results_replication",
+  "screen": "runs/screen_hopper",
+  "frozen": "runs/hmlp_frozen",
+  "enclr": "runs/hmlp_enclr",
+  "kl005": "runs/hmlp_kl005",
+  "nokl": "runs/hmlp_nokl",
+  "kl_dir": null,
+  "reference_pairs": [
+   "runs/screen_hopper/analysis/phase2_pairs.csv",
+   "runs/hmlp_frozen_analysis/phase2_pairs.csv"
+  ],
+  "reference_summaries": [
+   "runs/screen_hopper/analysis/gap_summary.md",
+   "runs/hmlp_frozen_analysis/gap_summary.md"
+  ],
+  "probe": [
+   "runs/screen_hopper/analysis/probe/probe_per_seed.csv",
+   "runs/hmlp_frozen/analysis/probe/probe_per_seed.csv"
+  ],
+  "ablation_history": "runs/screen_hopper/analysis/diagnostics/history_mlp_history_ablation_paired.csv",
+  "ablation_frozen": "runs/hmlp_frozen/analysis/diagnostics/history_mlp_frozen_history_ablation_paired.csv",
+  "phase3": "runs/screen_hopper/analysis/phase3",
+  "mac_pairwise": "",
+  "mac_kl": "",
+  "pairs": null,
+  "feasibility": null,
+  "feasible_threshold": 500.0,
+  "narrow_pairwise": null,
+  "narrow_screen": null,
+  "narrow_frozen": "runs/hmlp_frozen",
+  "upstream": [],
+  "driver": null,
+  "n_boot": 10000,
+  "bin_size": 20000,
+  "only_phase3": false
+ },
+ "generated": [
+  {
+   "file": "main_table.md",
+   "what": "main results table (mean + t CI over seeds, IQM + rliable CI)",
+   "inputs": "runs/screen_hopper/<method>/seed_*/eval_*.csv, runs/hmlp_frozen/history_mlp_frozen/seed_*/eval_*.csv"
+  },
+  {
+   "file": "main_table.csv",
+   "what": "same, machine readable",
+   "inputs": "runs/screen_hopper/<method>/seed_*/eval_*.csv, runs/hmlp_frozen/history_mlp_frozen/seed_*/eval_*.csv"
+  },
+  {
+   "file": "pairwise.md",
+   "what": "pairwise seed-level comparisons (Welch / paired t), 4 metrics",
+   "inputs": "runs/screen_hopper, runs/hmlp_frozen (eval CSVs)"
+  },
+  {
+   "file": "pairwise.csv",
+   "what": "same, machine readable",
+   "inputs": "as above"
+  },
+  {
+   "file": "consistency_check.md",
+   "what": "recomputed pairwise numbers vs existing gap summaries / phase2_pairs.csv",
+   "inputs": "runs\\screen_hopper\\analysis\\phase2_pairs.csv, runs\\hmlp_frozen_analysis\\phase2_pairs.csv, runs\\screen_hopper\\analysis\\gap_summary.md, runs\\hmlp_frozen_analysis\\gap_summary.md"
+  },
+  {
+   "file": "normalized_score.md",
+   "what": "normalized score on return with bootstrap interval and denominator check",
+   "inputs": "eval CSVs of all methods (see main_table)"
+  },
+  {
+   "file": "normalized_score.csv",
+   "what": "same, machine readable (includes denominator bootstrap diagnostics)",
+   "inputs": "as above"
+  },
+  {
+   "file": "normalized_score_return_per_step.md",
+   "what": "normalized score on return per step with bootstrap interval and denominator check",
+   "inputs": "eval CSVs of all methods (see main_table)"
+  },
+  {
+   "file": "normalized_score_return_per_step.csv",
+   "what": "same, machine readable (includes denominator bootstrap diagnostics)",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_learning_curves.png",
+   "what": "learning curves: DR, Oracle, History-MLP, frozen encoder, RMA (+ .pdf)",
+   "inputs": "<root>/<method>/seed_*/progress.csv (+ RMA progress_phase2.csv, config.yaml)"
+  },
+  {
+   "file": "learning_curves.csv",
+   "what": "binned curve values plotted in the learning-curve figure(s)",
+   "inputs": "as above"
+  },
+  {
+   "file": "auc.csv",
+   "what": "area under the training curve per seed (1M / 2M cut-off), mean + t CI over seeds",
+   "inputs": "progress.csv of every method"
+  },
+  {
+   "file": "fig_kl_trigger.png",
+   "what": "actual target_kl early-stop fraction over training, all methods (+ .pdf)",
+   "inputs": "results_replication/kl_early_stop_binned.csv (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop.md",
+   "what": "KL early stopping: per method, per phase, Welch comparisons",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop.csv",
+   "what": "same, method level (mean + t CI over seeds), machine readable",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop_per_seed.csv",
+   "what": "per-seed values for every window",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop_pairs.csv",
+   "what": "Welch comparisons, machine readable",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "kl_early_stop_binned.csv",
+   "what": "100k-step bins (plotted in fig_kl_trigger)",
+   "inputs": "<root>/<method>/seed_*/progress.csv + config.yaml (scripts/diagnose/kl_early_stop.py)"
+  },
+  {
+   "file": "fig_main_returns.png",
+   "what": "seed-level return and return-per-step of the main methods (+ .pdf)",
+   "inputs": "eval CSVs (as main_table)"
+  },
+  {
+   "file": "fig_probe.png",
+   "what": "probe R² per parameter dimension and feature (+ .pdf)",
+   "inputs": "runs\\screen_hopper\\analysis\\probe\\probe_per_seed.csv, runs\\hmlp_frozen\\analysis\\probe\\probe_per_seed.csv"
+  },
+  {
+   "file": "probe_r2.csv",
+   "what": "values plotted in fig_probe",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_ablation.png",
+   "what": "history ablation, paired t intervals (+ .pdf)",
+   "inputs": "runs/screen_hopper/analysis/diagnostics/history_mlp_history_ablation_paired.csv, runs/hmlp_frozen/analysis/diagnostics/history_mlp_frozen_history_ablation_paired.csv"
+  },
+  {
+   "file": "history_ablation.csv",
+   "what": "values plotted in fig_ablation",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_phase3.png",
+   "what": "Phase 3: extrapolation returns and mid-episode survival change (+ .pdf)",
+   "inputs": "runs\\screen_hopper\\analysis\\phase3"
+  },
+  {
+   "file": "phase3_plotted.csv",
+   "what": "values plotted in fig_phase3",
+   "inputs": "as above"
+  },
+  {
+   "file": "captions.md",
+   "what": "caption text of every figure (for the _nocap versions)",
+   "inputs": "generated with the figures"
+  },
+  {
+   "file": "fig_learning_curves_nocap.png",
+   "what": "fig_learning_curves without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_kl_trigger_nocap.png",
+   "what": "fig_kl_trigger without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_main_returns_nocap.png",
+   "what": "fig_main_returns without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_probe_nocap.png",
+   "what": "fig_probe without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_ablation_nocap.png",
+   "what": "fig_ablation without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  },
+  {
+   "file": "fig_phase3_nocap.png",
+   "what": "fig_phase3 without embedded caption (+ .pdf); caption in captions.md",
+   "inputs": "as above"
+  }
+ ],
+ "captions": {
+  "fig_learning_curves": "Training returns of the stochastic (sampled-action) policy on randomized dynamics, from progress.csv; these are NOT the deterministic evaluation returns of the main table. Each seed is averaged within 20k-step bins on a common grid; line = mean over seeds, band = t 95% interval over seeds. RMA: the solid curve is phase 1, trained with the TRUE z = mu(e) (privileged), so it is not directly comparable to the other methods; the dotted vertical line marks the end of phase 1 (from config). RMA phase 2 has no training-return record in progress.csv; its separate log (progress_phase2.csv) records returns of the frozen policy acting with DETERMINISTIC mean actions and z_hat (dashed), a different quantity.",
+  "fig_kl_trigger": "Share of PPO iterations that stopped before update_epochs = 10 because approx_kl exceeded target_kl = 0.02, read directly from the logged epochs_done (no inference). Each seed is averaged within 100k-step bins; line = mean over seeds, band = t 95% interval over seeds. RMA: phase 1 only (PPO with the true z); phase 2 is not a PPO update. Whole-run and per-phase values, the approx_kl > target_kl proxy and Welch comparisons are in kl_early_stop.md. All runs use a linearly annealed learning rate (anneal_lr: true; logged rate 3.0e-04 at the first iteration and 3.1e-07 at the last of a 2M-step run), so the decline of the curves towards the end of training coincides with the shrinking update size and should not be read as a change in the methods' behaviour alone.",
+  "fig_main_returns": "Dots: one training seed (mean over 50 parameter sets x 2 deterministic episodes). Black: mean over seeds with t 95% interval. Axes are matplotlib defaults (not truncated for emphasis).",
+  "fig_probe": "Ridge probes, 5-fold CV over parameter sets; bars = mean over seeds, error bars = t 95% interval over seeds. Negative R² = worse than predicting the mean. Random encoder and raw history (History-MLP rollouts) are taken from the main History-MLP runs.",
+  "fig_ablation": "Points: mean over seeds of the paired return difference, with a paired t 95% interval over seeds. normal − zero: history and mask set to zero; normal − shuffled: history from a shadow episode on a different parameter set. Same 50 parameter sets and episode seeds as the main evaluation.",
+  "fig_phase3": "Values from the Phase 3 per-seed tables (mean over seeds, t 95% interval over seeds). Mid-episode panels use only episodes alive at T0 and compare each episode with its no-change control; methods that often fall before T0 contribute few episodes (see n_eps_reached_T0 / n_seeds_with_data in phase3_plotted.csv). Multiple comparisons: the Phase 3 summary reports 468 unadjusted pairwise intervals; individual differences should be treated as exploratory."
+ },
+ "missing": [
+  "Stochastic-policy training returns of RMA phase 2: not logged in progress.csv (phase 2 logs deterministic-action returns with z_hat in progress_phase2.csv, a different quantity); RMA's 2M AUC is therefore not reported.",
+  "Not built because no input was given for this setting: comparison_mac_vs_windows (--mac-pairwise)."
+ ],
+ "skipped": [
+  "History-MLP variants History-MLP (enc LR 1e-4), History-MLP (target_kl 0.05), History-MLP (no target_kl) (run directories runs\\hmlp_enclr\\history_mlp, runs\\hmlp_kl005\\history_mlp, runs\\hmlp_nokl\\history_mlp do not exist): these variants were only run on an earlier machine; their training-return summaries are in results_kl_variants/. Their rows in normalized_score*, their learning curves (fig_learning_curves_appendix) and their KL values are therefore not part of this build."
+ ],
+ "stats_notes": [],
+ "command": ".venv/Scripts/python.exe scripts/report/make_report_assets.py --out results_replication"
+}

@@ -1,0 +1,13 @@
+{
+  "root": "runs\\hmlp_frozen",
+  "n_params": 50,
+  "episodes": 2,
+  "eval_seed": 20260923,
+  "methods": [
+    "history_mlp_frozen"
+  ],
+  "labels": {
+    "history_mlp_frozen": "hmlp_frozen"
+  },
+  "controls": true
+}

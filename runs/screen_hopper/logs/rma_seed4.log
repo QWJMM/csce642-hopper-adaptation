@@ -1,0 +1,1038 @@
+[rma s4] step=2048 return=20.0 sps=332
+[rma s4] step=4096 return=32.7 sps=330
+[rma s4] step=6144 return=54.0 sps=340
+[rma s4] step=8192 return=110.1 sps=330
+[rma s4] step=10240 return=114.0 sps=318
+[rma s4] step=12288 return=180.1 sps=288
+[rma s4] step=14336 return=162.7 sps=206
+[rma s4] step=16384 return=176.3 sps=197
+[rma s4] step=18432 return=188.3 sps=198
+[rma s4] step=20480 return=202.0 sps=202
+[rma s4] step=22528 return=205.5 sps=207
+[rma s4] step=24576 return=217.9 sps=212
+[rma s4] step=26624 return=223.3 sps=218
+[rma s4] step=28672 return=220.7 sps=223
+[rma s4] step=30720 return=225.5 sps=229
+[rma s4] step=32768 return=228.7 sps=233
+[rma s4] step=34816 return=237.7 sps=238
+[rma s4] step=36864 return=262.1 sps=242
+[rma s4] step=38912 return=257.2 sps=243
+[rma s4] step=40960 return=270.1 sps=243
+[rma s4] step=43008 return=289.3 sps=228
+[rma s4] step=45056 return=297.1 sps=214
+[rma s4] step=47104 return=284.8 sps=212
+[rma s4] step=49152 return=310.3 sps=213
+[rma s4] step=51200 return=320.7 sps=215
+[rma s4] step=53248 return=334.1 sps=218
+[rma s4] step=55296 return=307.6 sps=220
+[rma s4] step=57344 return=328.4 sps=222
+[rma s4] step=59392 return=322.5 sps=225
+[rma s4] step=61440 return=332.5 sps=227
+[rma s4] step=63488 return=373.6 sps=229
+[rma s4] step=65536 return=346.4 sps=230
+[rma s4] step=67584 return=335.7 sps=230
+[rma s4] step=69632 return=367.5 sps=221
+[rma s4] step=71680 return=369.6 sps=214
+[rma s4] step=73728 return=339.0 sps=213
+[rma s4] step=75776 return=343.1 sps=213
+[rma s4] step=77824 return=349.6 sps=215
+[rma s4] step=79872 return=363.5 sps=216
+[rma s4] step=81920 return=427.0 sps=218
+[rma s4] step=83968 return=398.3 sps=220
+[rma s4] step=86016 return=382.9 sps=222
+[rma s4] step=88064 return=447.5 sps=223
+[rma s4] step=90112 return=466.5 sps=225
+[rma s4] step=92160 return=428.7 sps=227
+[rma s4] step=94208 return=371.7 sps=228
+[rma s4] step=96256 return=387.4 sps=229
+[rma s4] step=98304 return=404.1 sps=225
+[rma s4] step=100352 return=420.4 sps=218
+[rma s4] step=102400 return=469.3 sps=217
+[rma s4] step=104448 return=419.0 sps=217
+[rma s4] step=106496 return=377.2 sps=218
+[rma s4] step=108544 return=490.6 sps=219
+[rma s4] step=110592 return=478.7 sps=220
+[rma s4] step=112640 return=489.0 sps=222
+[rma s4] step=114688 return=440.7 sps=223
+[rma s4] step=116736 return=465.5 sps=224
+[rma s4] step=118784 return=556.4 sps=226
+[rma s4] step=120832 return=568.7 sps=227
+[rma s4] step=122880 return=546.5 sps=228
+[rma s4] step=124928 return=548.6 sps=229
+[rma s4] step=126976 return=510.5 sps=229
+[rma s4] step=129024 return=420.2 sps=225
+[rma s4] step=131072 return=454.2 sps=222
+[rma s4] step=133120 return=629.8 sps=222
+[rma s4] step=135168 return=797.0 sps=222
+[rma s4] step=137216 return=521.2 sps=223
+[rma s4] step=139264 return=591.3 sps=224
+[rma s4] step=141312 return=557.1 sps=225
+[rma s4] step=143360 return=492.1 sps=226
+[rma s4] step=145408 return=429.8 sps=227
+[rma s4] step=147456 return=653.3 sps=228
+[rma s4] step=149504 return=573.7 sps=229
+[rma s4] step=151552 return=467.3 sps=230
+[rma s4] step=153600 return=473.8 sps=231
+[rma s4] step=155648 return=514.2 sps=232
+[rma s4] step=157696 return=470.5 sps=232
+[rma s4] step=159744 return=583.0 sps=229
+[rma s4] step=161792 return=453.3 sps=225
+[rma s4] step=163840 return=597.0 sps=225
+[rma s4] step=165888 return=633.9 sps=225
+[rma s4] step=167936 return=791.5 sps=225
+[rma s4] step=169984 return=557.9 sps=226
+[rma s4] step=172032 return=470.6 sps=227
+[rma s4] step=174080 return=835.3 sps=227
+[rma s4] step=176128 return=639.7 sps=228
+[rma s4] step=178176 return=694.6 sps=229
+[rma s4] step=180224 return=530.5 sps=230
+[rma s4] step=182272 return=529.0 sps=231
+[rma s4] step=184320 return=468.8 sps=231
+[rma s4] step=186368 return=508.4 sps=232
+[rma s4] step=188416 return=694.2 sps=230
+[rma s4] step=190464 return=601.6 sps=227
+[rma s4] step=192512 return=820.1 sps=226
+[rma s4] step=194560 return=592.3 sps=226
+[rma s4] step=196608 return=479.0 sps=226
+[rma s4] step=198656 return=540.1 sps=227
+[rma s4] step=200704 return=474.3 sps=227
+[rma s4] step=202752 return=688.2 sps=228
+[rma s4] step=204800 return=596.5 sps=229
+[rma s4] step=206848 return=656.4 sps=230
+[rma s4] step=208896 return=436.4 sps=230
+[rma s4] step=210944 return=466.0 sps=231
+[rma s4] step=212992 return=489.5 sps=232
+[rma s4] step=215040 return=619.8 sps=232
+[rma s4] step=217088 return=548.6 sps=232
+[rma s4] step=219136 return=612.2 sps=229
+[rma s4] step=221184 return=478.6 sps=227
+[rma s4] step=223232 return=494.9 sps=227
+[rma s4] step=225280 return=621.3 sps=227
+[rma s4] step=227328 return=632.6 sps=228
+[rma s4] step=229376 return=691.8 sps=228
+[rma s4] step=231424 return=601.4 sps=229
+[rma s4] step=233472 return=635.8 sps=229
+[rma s4] step=235520 return=763.2 sps=230
+[rma s4] step=237568 return=545.4 sps=231
+[rma s4] step=239616 return=537.5 sps=231
+[rma s4] step=241664 return=585.2 sps=232
+[rma s4] step=243712 return=590.0 sps=232
+[rma s4] step=245760 return=574.4 sps=233
+[rma s4] step=247808 return=707.6 sps=232
+[rma s4] step=249856 return=520.0 sps=228
+[rma s4] step=251904 return=635.8 sps=228
+[rma s4] step=253952 return=680.5 sps=227
+[rma s4] step=256000 return=647.8 sps=228
+[rma s4] step=258048 return=614.9 sps=228
+[rma s4] step=260096 return=751.1 sps=229
+[rma s4] step=262144 return=581.3 sps=229
+[rma s4] step=264192 return=776.2 sps=230
+[rma s4] step=266240 return=699.5 sps=231
+[rma s4] step=268288 return=606.0 sps=231
+[rma s4] step=270336 return=624.1 sps=232
+[rma s4] step=272384 return=838.1 sps=233
+[rma s4] step=274432 return=599.8 sps=233
+[rma s4] step=276480 return=661.1 sps=233
+[rma s4] step=278528 return=617.6 sps=233
+[rma s4] step=280576 return=656.2 sps=230
+[rma s4] step=282624 return=758.4 sps=230
+[rma s4] step=284672 return=741.7 sps=229
+[rma s4] step=286720 return=711.8 sps=230
+[rma s4] step=288768 return=580.6 sps=230
+[rma s4] step=290816 return=806.0 sps=230
+[rma s4] step=292864 return=954.3 sps=231
+[rma s4] step=294912 return=663.3 sps=231
+[rma s4] step=296960 return=836.1 sps=232
+[rma s4] step=299008 return=550.3 sps=233
+[rma s4] step=301056 return=702.5 sps=234
+[rma s4] step=303104 return=693.4 sps=234
+[rma s4] step=305152 return=589.2 sps=235
+[rma s4] step=307200 return=538.1 sps=235
+[rma s4] step=309248 return=736.6 sps=235
+[rma s4] step=311296 return=717.5 sps=235
+[rma s4] step=313344 return=772.3 sps=233
+[rma s4] step=315392 return=857.6 sps=232
+[rma s4] step=317440 return=664.4 sps=232
+[rma s4] step=319488 return=559.5 sps=232
+[rma s4] step=321536 return=682.9 sps=233
+[rma s4] step=323584 return=626.4 sps=233
+[rma s4] step=325632 return=654.0 sps=234
+[rma s4] step=327680 return=596.4 sps=234
+[rma s4] step=329728 return=579.4 sps=235
+[rma s4] step=331776 return=844.2 sps=235
+[rma s4] step=333824 return=491.0 sps=236
+[rma s4] step=335872 return=552.6 sps=236
+[rma s4] step=337920 return=558.6 sps=236
+[rma s4] step=339968 return=658.9 sps=237
+[rma s4] step=342016 return=603.0 sps=237
+[rma s4] step=344064 return=507.8 sps=237
+[rma s4] step=346112 return=627.9 sps=234
+[rma s4] step=348160 return=486.1 sps=234
+[rma s4] step=350208 return=541.4 sps=234
+[rma s4] step=352256 return=682.3 sps=234
+[rma s4] step=354304 return=818.5 sps=235
+[rma s4] step=356352 return=490.8 sps=235
+[rma s4] step=358400 return=564.0 sps=235
+[rma s4] step=360448 return=739.3 sps=236
+[rma s4] step=362496 return=588.1 sps=236
+[rma s4] step=364544 return=626.7 sps=237
+[rma s4] step=366592 return=675.2 sps=237
+[rma s4] step=368640 return=539.4 sps=238
+[rma s4] step=370688 return=596.5 sps=238
+[rma s4] step=372736 return=619.7 sps=239
+[rma s4] step=374784 return=486.5 sps=239
+[rma s4] step=376832 return=613.5 sps=238
+[rma s4] step=378880 return=678.4 sps=236
+[rma s4] step=380928 return=475.7 sps=236
+[rma s4] step=382976 return=969.1 sps=236
+[rma s4] step=385024 return=678.4 sps=236
+[rma s4] step=387072 return=649.3 sps=236
+[rma s4] step=389120 return=651.8 sps=237
+[rma s4] step=391168 return=562.9 sps=237
+[rma s4] step=393216 return=589.8 sps=237
+[rma s4] step=395264 return=633.1 sps=238
+[rma s4] step=397312 return=722.0 sps=238
+[rma s4] step=399360 return=621.9 sps=239
+[rma s4] step=401408 return=399.4 sps=239
+[rma s4] step=403456 return=691.8 sps=239
+[rma s4] step=405504 return=732.5 sps=240
+[rma s4] step=407552 return=916.0 sps=240
+[rma s4] step=409600 return=473.7 sps=239
+[rma s4] step=411648 return=719.5 sps=238
+[rma s4] step=413696 return=594.6 sps=237
+[rma s4] step=415744 return=888.3 sps=238
+[rma s4] step=417792 return=746.0 sps=238
+[rma s4] step=419840 return=498.2 sps=238
+[rma s4] step=421888 return=475.3 sps=239
+[rma s4] step=423936 return=819.8 sps=239
+[rma s4] step=425984 return=493.5 sps=239
+[rma s4] step=428032 return=500.5 sps=240
+[rma s4] step=430080 return=672.2 sps=240
+[rma s4] step=432128 return=530.7 sps=240
+[rma s4] step=434176 return=618.7 sps=241
+[rma s4] step=436224 return=917.1 sps=241
+[rma s4] step=438272 return=559.1 sps=242
+[rma s4] step=440320 return=688.9 sps=242
+[rma s4] step=442368 return=507.2 sps=242
+[rma s4] step=444416 return=654.0 sps=241
+[rma s4] step=446464 return=552.9 sps=240
+[rma s4] step=448512 return=756.2 sps=240
+[rma s4] step=450560 return=1099.7 sps=240
+[rma s4] step=452608 return=575.5 sps=240
+[rma s4] step=454656 return=538.5 sps=240
+[rma s4] step=456704 return=684.8 sps=240
+[rma s4] step=458752 return=535.2 sps=240
+[rma s4] step=460800 return=880.9 sps=241
+[rma s4] step=462848 return=643.6 sps=241
+[rma s4] step=464896 return=513.7 sps=241
+[rma s4] step=466944 return=758.1 sps=242
+[rma s4] step=468992 return=533.8 sps=242
+[rma s4] step=471040 return=661.2 sps=242
+[rma s4] step=473088 return=646.1 sps=242
+[rma s4] step=475136 return=488.5 sps=241
+[rma s4] step=477184 return=534.3 sps=240
+[rma s4] step=479232 return=627.7 sps=240
+[rma s4] step=481280 return=644.2 sps=240
+[rma s4] step=483328 return=562.2 sps=240
+[rma s4] step=485376 return=638.0 sps=240
+[rma s4] step=487424 return=593.7 sps=241
+[rma s4] step=489472 return=652.2 sps=241
+[rma s4] step=491520 return=735.6 sps=241
+[rma s4] step=493568 return=564.0 sps=242
+[rma s4] step=495616 return=661.9 sps=242
+[rma s4] step=497664 return=535.0 sps=242
+[rma s4] step=499712 return=633.9 sps=242
+[rma s4] step=501760 return=522.4 sps=243
+[rma s4] step=503808 return=599.5 sps=242
+[rma s4] step=505856 return=511.3 sps=241
+[rma s4] step=507904 return=503.6 sps=240
+[rma s4] step=509952 return=523.7 sps=240
+[rma s4] step=512000 return=636.2 sps=240
+[rma s4] step=514048 return=566.8 sps=240
+[rma s4] step=516096 return=923.2 sps=240
+[rma s4] step=518144 return=589.8 sps=240
+[rma s4] step=520192 return=549.7 sps=241
+[rma s4] step=522240 return=667.0 sps=241
+[rma s4] step=524288 return=588.7 sps=241
+[rma s4] step=526336 return=512.3 sps=242
+[rma s4] step=528384 return=533.4 sps=242
+[rma s4] step=530432 return=837.1 sps=242
+[rma s4] step=532480 return=559.4 sps=242
+[rma s4] step=534528 return=649.9 sps=243
+[rma s4] step=536576 return=431.5 sps=242
+[rma s4] step=538624 return=606.4 sps=241
+[rma s4] step=540672 return=709.3 sps=241
+[rma s4] step=542720 return=589.3 sps=241
+[rma s4] step=544768 return=469.4 sps=241
+[rma s4] step=546816 return=640.3 sps=241
+[rma s4] step=548864 return=669.5 sps=242
+[rma s4] step=550912 return=593.5 sps=242
+[rma s4] step=552960 return=682.5 sps=242
+[rma s4] step=555008 return=453.7 sps=243
+[rma s4] step=557056 return=732.2 sps=243
+[rma s4] step=559104 return=708.1 sps=243
+[rma s4] step=561152 return=628.1 sps=244
+[rma s4] step=563200 return=509.5 sps=244
+[rma s4] step=565248 return=505.8 sps=244
+[rma s4] step=567296 return=629.9 sps=245
+[rma s4] step=569344 return=528.6 sps=245
+[rma s4] step=571392 return=700.1 sps=245
+[rma s4] step=573440 return=597.5 sps=245
+[rma s4] step=575488 return=659.0 sps=243
+[rma s4] step=577536 return=630.3 sps=243
+[rma s4] step=579584 return=673.5 sps=243
+[rma s4] step=581632 return=758.1 sps=243
+[rma s4] step=583680 return=687.5 sps=244
+[rma s4] step=585728 return=623.2 sps=244
+[rma s4] step=587776 return=611.9 sps=244
+[rma s4] step=589824 return=669.7 sps=244
+[rma s4] step=591872 return=776.3 sps=245
+[rma s4] step=593920 return=596.4 sps=245
+[rma s4] step=595968 return=821.1 sps=245
+[rma s4] step=598016 return=667.0 sps=246
+[rma s4] step=600064 return=628.5 sps=246
+[rma s4] step=602112 return=740.5 sps=246
+[rma s4] step=604160 return=509.1 sps=246
+[rma s4] step=606208 return=923.4 sps=247
+[rma s4] step=608256 return=618.8 sps=246
+[rma s4] step=610304 return=697.5 sps=245
+[rma s4] step=612352 return=592.2 sps=245
+[rma s4] step=614400 return=1086.1 sps=245
+[rma s4] step=616448 return=550.8 sps=245
+[rma s4] step=618496 return=605.4 sps=245
+[rma s4] step=620544 return=844.0 sps=245
+[rma s4] step=622592 return=981.5 sps=245
+[rma s4] step=624640 return=734.5 sps=245
+[rma s4] step=626688 return=731.3 sps=246
+[rma s4] step=628736 return=695.4 sps=246
+[rma s4] step=630784 return=709.5 sps=246
+[rma s4] step=632832 return=632.2 sps=246
+[rma s4] step=634880 return=605.3 sps=247
+[rma s4] step=636928 return=609.0 sps=247
+[rma s4] step=638976 return=728.9 sps=247
+[rma s4] step=641024 return=524.4 sps=247
+[rma s4] step=643072 return=647.0 sps=247
+[rma s4] step=645120 return=928.3 sps=246
+[rma s4] step=647168 return=678.8 sps=245
+[rma s4] step=649216 return=823.7 sps=245
+[rma s4] step=651264 return=1058.3 sps=245
+[rma s4] step=653312 return=918.7 sps=246
+[rma s4] step=655360 return=708.3 sps=246
+[rma s4] step=657408 return=753.5 sps=246
+[rma s4] step=659456 return=578.3 sps=246
+[rma s4] step=661504 return=670.3 sps=247
+[rma s4] step=663552 return=543.9 sps=247
+[rma s4] step=665600 return=1116.7 sps=247
+[rma s4] step=667648 return=565.0 sps=247
+[rma s4] step=669696 return=895.8 sps=248
+[rma s4] step=671744 return=1375.4 sps=248
+[rma s4] step=673792 return=583.6 sps=248
+[rma s4] step=675840 return=740.0 sps=246
+[rma s4] step=677888 return=576.9 sps=246
+[rma s4] step=679936 return=725.6 sps=246
+[rma s4] step=681984 return=674.9 sps=246
+[rma s4] step=684032 return=850.7 sps=246
+[rma s4] step=686080 return=646.7 sps=246
+[rma s4] step=688128 return=774.2 sps=246
+[rma s4] step=690176 return=1022.4 sps=246
+[rma s4] step=692224 return=800.5 sps=247
+[rma s4] step=694272 return=681.0 sps=247
+[rma s4] step=696320 return=751.4 sps=247
+[rma s4] step=698368 return=732.5 sps=247
+[rma s4] step=700416 return=704.7 sps=248
+[rma s4] step=702464 return=792.4 sps=248
+[rma s4] step=704512 return=619.1 sps=248
+[rma s4] step=706560 return=1098.9 sps=248
+[rma s4] step=708608 return=767.2 sps=248
+[rma s4] step=710656 return=631.8 sps=247
+[rma s4] step=712704 return=861.3 sps=247
+[rma s4] step=714752 return=663.0 sps=247
+[rma s4] step=716800 return=1037.8 sps=247
+[rma s4] step=718848 return=570.6 sps=247
+[rma s4] step=720896 return=596.5 sps=247
+[rma s4] step=722944 return=1258.4 sps=247
+[rma s4] step=724992 return=728.4 sps=247
+[rma s4] step=727040 return=814.6 sps=248
+[rma s4] step=729088 return=605.4 sps=248
+[rma s4] step=731136 return=1519.3 sps=248
+[rma s4] step=733184 return=787.4 sps=248
+[rma s4] step=735232 return=656.3 sps=249
+[rma s4] step=737280 return=746.7 sps=249
+[rma s4] step=739328 return=653.8 sps=249
+[rma s4] step=741376 return=855.0 sps=249
+[rma s4] step=743424 return=1023.2 sps=247
+[rma s4] step=745472 return=1032.4 sps=247
+[rma s4] step=747520 return=916.6 sps=247
+[rma s4] step=749568 return=631.2 sps=247
+[rma s4] step=751616 return=846.7 sps=247
+[rma s4] step=753664 return=1664.3 sps=247
+[rma s4] step=755712 return=931.9 sps=247
+[rma s4] step=757760 return=1021.1 sps=248
+[rma s4] step=759808 return=919.2 sps=248
+[rma s4] step=761856 return=685.5 sps=248
+[rma s4] step=763904 return=801.6 sps=248
+[rma s4] step=765952 return=787.8 sps=248
+[rma s4] step=768000 return=1070.5 sps=249
+[rma s4] step=770048 return=637.6 sps=249
+[rma s4] step=772096 return=691.3 sps=249
+[rma s4] step=774144 return=625.5 sps=249
+[rma s4] step=776192 return=684.9 sps=248
+[rma s4] step=778240 return=846.9 sps=248
+[rma s4] step=780288 return=565.0 sps=248
+[rma s4] step=782336 return=734.4 sps=248
+[rma s4] step=784384 return=936.7 sps=248
+[rma s4] step=786432 return=864.4 sps=248
+[rma s4] step=788480 return=594.1 sps=248
+[rma s4] step=790528 return=1045.1 sps=248
+[rma s4] step=792576 return=934.6 sps=249
+[rma s4] step=794624 return=696.2 sps=249
+[rma s4] step=796672 return=1047.7 sps=249
+[rma s4] step=798720 return=969.6 sps=249
+[rma s4] step=800768 return=803.9 sps=249
+[rma s4] step=802816 return=815.3 sps=250
+[rma s4] step=804864 return=588.8 sps=250
+[rma s4] step=806912 return=1120.2 sps=250
+[rma s4] step=808960 return=808.0 sps=250
+[rma s4] step=811008 return=670.6 sps=249
+[rma s4] step=813056 return=882.1 sps=249
+[rma s4] step=815104 return=950.3 sps=248
+[rma s4] step=817152 return=1036.9 sps=249
+[rma s4] step=819200 return=1956.1 sps=249
+[rma s4] step=821248 return=790.7 sps=249
+[rma s4] step=823296 return=747.2 sps=249
+[rma s4] step=825344 return=683.0 sps=249
+[rma s4] step=827392 return=785.5 sps=249
+[rma s4] step=829440 return=801.0 sps=250
+[rma s4] step=831488 return=668.3 sps=250
+[rma s4] step=833536 return=732.0 sps=250
+[rma s4] step=835584 return=1126.3 sps=250
+[rma s4] step=837632 return=1001.6 sps=250
+[rma s4] step=839680 return=1083.0 sps=250
+[rma s4] step=841728 return=779.5 sps=250
+[rma s4] step=843776 return=824.1 sps=249
+[rma s4] step=845824 return=648.5 sps=249
+[rma s4] step=847872 return=725.1 sps=249
+[rma s4] step=849920 return=834.0 sps=249
+[rma s4] step=851968 return=704.4 sps=249
+[rma s4] step=854016 return=486.1 sps=249
+[rma s4] step=856064 return=656.0 sps=249
+[rma s4] step=858112 return=559.9 sps=249
+[rma s4] step=860160 return=778.1 sps=250
+[rma s4] step=862208 return=553.3 sps=250
+[rma s4] step=864256 return=781.3 sps=250
+[rma s4] step=866304 return=878.3 sps=250
+[rma s4] step=868352 return=967.8 sps=250
+[rma s4] step=870400 return=1026.2 sps=250
+[rma s4] step=872448 return=616.5 sps=251
+[rma s4] step=874496 return=909.4 sps=250
+[rma s4] step=876544 return=756.3 sps=249
+[rma s4] step=878592 return=676.2 sps=249
+[rma s4] step=880640 return=759.2 sps=249
+[rma s4] step=882688 return=710.6 sps=249
+[rma s4] step=884736 return=1269.2 sps=249
+[rma s4] step=886784 return=656.8 sps=250
+[rma s4] step=888832 return=848.4 sps=250
+[rma s4] step=890880 return=699.3 sps=250
+[rma s4] step=892928 return=635.1 sps=250
+[rma s4] step=894976 return=1073.8 sps=250
+[rma s4] step=897024 return=581.7 sps=251
+[rma s4] step=899072 return=788.4 sps=251
+[rma s4] step=901120 return=940.8 sps=251
+[rma s4] step=903168 return=588.7 sps=251
+[rma s4] step=905216 return=557.4 sps=251
+[rma s4] step=907264 return=998.4 sps=250
+[rma s4] step=909312 return=1089.4 sps=249
+[rma s4] step=911360 return=635.2 sps=249
+[rma s4] step=913408 return=896.0 sps=249
+[rma s4] step=915456 return=617.8 sps=249
+[rma s4] step=917504 return=862.7 sps=249
+[rma s4] step=919552 return=754.6 sps=250
+[rma s4] step=921600 return=637.2 sps=250
+[rma s4] step=923648 return=714.5 sps=250
+[rma s4] step=925696 return=1058.2 sps=250
+[rma s4] step=927744 return=1136.3 sps=250
+[rma s4] step=929792 return=708.7 sps=250
+[rma s4] step=931840 return=733.4 sps=251
+[rma s4] step=933888 return=1169.1 sps=251
+[rma s4] step=935936 return=929.9 sps=251
+[rma s4] step=937984 return=936.9 sps=251
+[rma s4] step=940032 return=699.4 sps=250
+[rma s4] step=942080 return=776.5 sps=250
+[rma s4] step=944128 return=788.0 sps=250
+[rma s4] step=946176 return=659.2 sps=250
+[rma s4] step=948224 return=778.7 sps=250
+[rma s4] step=950272 return=1022.6 sps=250
+[rma s4] step=952320 return=872.6 sps=250
+[rma s4] step=954368 return=705.6 sps=250
+[rma s4] step=956416 return=934.1 sps=250
+[rma s4] step=958464 return=1072.2 sps=250
+[rma s4] step=960512 return=593.0 sps=250
+[rma s4] step=962560 return=859.0 sps=251
+[rma s4] step=964608 return=804.8 sps=251
+[rma s4] step=966656 return=881.9 sps=251
+[rma s4] step=968704 return=1066.8 sps=251
+[rma s4] step=970752 return=781.0 sps=251
+[rma s4] step=972800 return=825.9 sps=250
+[rma s4] step=974848 return=1035.2 sps=249
+[rma s4] step=976896 return=839.0 sps=249
+[rma s4] step=978944 return=718.5 sps=250
+[rma s4] step=980992 return=759.2 sps=250
+[rma s4] step=983040 return=848.4 sps=250
+[rma s4] step=985088 return=1516.4 sps=250
+[rma s4] step=987136 return=881.6 sps=250
+[rma s4] step=989184 return=787.8 sps=250
+[rma s4] step=991232 return=678.7 sps=250
+[rma s4] step=993280 return=1206.8 sps=250
+[rma s4] step=995328 return=2318.8 sps=251
+[rma s4] step=997376 return=908.4 sps=251
+[rma s4] step=999424 return=639.4 sps=251
+[rma s4] step=1001472 return=742.9 sps=251
+[rma s4] step=1003520 return=1165.2 sps=250
+[rma s4] step=1005568 return=644.9 sps=250
+[rma s4] step=1007616 return=822.6 sps=250
+[rma s4] step=1009664 return=816.8 sps=250
+[rma s4] step=1011712 return=660.4 sps=250
+[rma s4] step=1013760 return=1291.3 sps=250
+[rma s4] step=1015808 return=856.2 sps=250
+[rma s4] step=1017856 return=878.5 sps=250
+[rma s4] step=1019904 return=1314.5 sps=250
+[rma s4] step=1021952 return=1049.0 sps=250
+[rma s4] step=1024000 return=1042.3 sps=251
+[rma s4] step=1026048 return=1246.7 sps=251
+[rma s4] step=1028096 return=954.3 sps=251
+[rma s4] step=1030144 return=914.1 sps=251
+[rma s4] step=1032192 return=877.2 sps=251
+[rma s4] step=1034240 return=892.5 sps=250
+[rma s4] step=1036288 return=1495.7 sps=250
+[rma s4] step=1038336 return=1690.9 sps=249
+[rma s4] step=1040384 return=997.1 sps=249
+[rma s4] step=1042432 return=978.9 sps=250
+[rma s4] step=1044480 return=940.9 sps=250
+[rma s4] step=1046528 return=619.6 sps=250
+[rma s4] step=1048576 return=682.0 sps=250
+[rma s4] step=1050624 return=829.3 sps=250
+[rma s4] step=1052672 return=1564.4 sps=250
+[rma s4] step=1054720 return=958.0 sps=250
+[rma s4] step=1056768 return=1553.4 sps=251
+[rma s4] step=1058816 return=642.8 sps=251
+[rma s4] step=1060864 return=955.2 sps=251
+[rma s4] step=1062912 return=898.8 sps=251
+[rma s4] step=1064960 return=964.0 sps=251
+[rma s4] step=1067008 return=1009.3 sps=250
+[rma s4] step=1069056 return=1039.0 sps=249
+[rma s4] step=1071104 return=1818.8 sps=249
+[rma s4] step=1073152 return=769.8 sps=249
+[rma s4] step=1075200 return=619.6 sps=249
+[rma s4] step=1077248 return=901.9 sps=250
+[rma s4] step=1079296 return=1024.1 sps=250
+[rma s4] step=1081344 return=802.4 sps=250
+[rma s4] step=1083392 return=1282.6 sps=250
+[rma s4] step=1085440 return=1356.1 sps=250
+[rma s4] step=1087488 return=925.6 sps=250
+[rma s4] step=1089536 return=844.4 sps=250
+[rma s4] step=1091584 return=688.6 sps=250
+[rma s4] step=1093632 return=1041.3 sps=251
+[rma s4] step=1095680 return=924.5 sps=250
+[rma s4] step=1097728 return=839.5 sps=249
+[rma s4] step=1099776 return=825.4 sps=249
+[rma s4] step=1101824 return=1426.0 sps=249
+[rma s4] step=1103872 return=929.1 sps=249
+[rma s4] step=1105920 return=737.3 sps=249
+[rma s4] step=1107968 return=1134.2 sps=249
+[rma s4] step=1110016 return=1094.0 sps=249
+[rma s4] step=1112064 return=1421.4 sps=250
+[rma s4] step=1114112 return=883.7 sps=250
+[rma s4] step=1116160 return=1473.1 sps=250
+[rma s4] step=1118208 return=1246.0 sps=250
+[rma s4] step=1120256 return=837.3 sps=250
+[rma s4] step=1122304 return=1040.6 sps=250
+[rma s4] step=1124352 return=1112.3 sps=250
+[rma s4] step=1126400 return=1208.7 sps=250
+[rma s4] step=1128448 return=1215.7 sps=249
+[rma s4] step=1130496 return=812.7 sps=249
+[rma s4] step=1132544 return=1029.1 sps=249
+[rma s4] step=1134592 return=812.5 sps=249
+[rma s4] step=1136640 return=917.4 sps=249
+[rma s4] step=1138688 return=1161.5 sps=249
+[rma s4] step=1140736 return=1171.2 sps=249
+[rma s4] step=1142784 return=986.5 sps=249
+[rma s4] step=1144832 return=984.2 sps=250
+[rma s4] step=1146880 return=1106.1 sps=250
+[rma s4] step=1148928 return=694.0 sps=250
+[rma s4] step=1150976 return=1053.2 sps=250
+[rma s4] step=1153024 return=482.8 sps=250
+[rma s4] step=1155072 return=904.5 sps=250
+[rma s4] step=1157120 return=1189.8 sps=250
+[rma s4] step=1159168 return=692.0 sps=249
+[rma s4] step=1161216 return=865.9 sps=249
+[rma s4] step=1163264 return=962.9 sps=249
+[rma s4] step=1165312 return=845.8 sps=249
+[rma s4] step=1167360 return=919.4 sps=249
+[rma s4] step=1169408 return=1064.6 sps=249
+[rma s4] step=1171456 return=921.9 sps=249
+[rma s4] step=1173504 return=1416.7 sps=249
+[rma s4] step=1175552 return=1371.5 sps=249
+[rma s4] step=1177600 return=834.3 sps=249
+[rma s4] step=1179648 return=1069.3 sps=250
+[rma s4] step=1181696 return=654.2 sps=250
+[rma s4] step=1183744 return=827.3 sps=250
+[rma s4] step=1185792 return=836.1 sps=250
+[rma s4] step=1187840 return=1365.1 sps=250
+[rma s4] step=1189888 return=1402.3 sps=249
+[rma s4] step=1191936 return=1349.8 sps=249
+[rma s4] step=1193984 return=1593.7 sps=249
+[rma s4] step=1196032 return=803.4 sps=249
+[rma s4] step=1198080 return=801.1 sps=249
+[rma s4] step=1200128 return=745.9 sps=249
+[rma s4] step=1202176 return=968.5 sps=249
+[rma s4] step=1204224 return=1152.6 sps=249
+[rma s4] step=1206272 return=1124.7 sps=249
+[rma s4] step=1208320 return=1363.0 sps=249
+[rma s4] step=1210368 return=1244.2 sps=249
+[rma s4] step=1212416 return=834.5 sps=250
+[rma s4] step=1214464 return=962.3 sps=250
+[rma s4] step=1216512 return=1542.9 sps=250
+[rma s4] step=1218560 return=781.3 sps=250
+[rma s4] step=1220608 return=827.9 sps=249
+[rma s4] step=1222656 return=1062.0 sps=248
+[rma s4] step=1224704 return=788.7 sps=248
+[rma s4] step=1226752 return=601.7 sps=248
+[rma s4] step=1228800 return=727.9 sps=248
+[rma s4] step=1230848 return=1289.5 sps=248
+[rma s4] step=1232896 return=1095.0 sps=249
+[rma s4] step=1234944 return=877.4 sps=249
+[rma s4] step=1236992 return=846.5 sps=249
+[rma s4] step=1239040 return=988.0 sps=249
+[rma s4] step=1241088 return=598.3 sps=249
+[rma s4] step=1243136 return=775.3 sps=249
+[rma s4] step=1245184 return=718.7 sps=249
+[rma s4] step=1247232 return=911.7 sps=249
+[rma s4] step=1249280 return=897.6 sps=249
+[rma s4] step=1251328 return=1260.4 sps=249
+[rma s4] step=1253376 return=645.3 sps=248
+[rma s4] step=1255424 return=692.2 sps=248
+[rma s4] step=1257472 return=698.8 sps=248
+[rma s4] step=1259520 return=598.6 sps=248
+[rma s4] step=1261568 return=765.4 sps=248
+[rma s4] step=1263616 return=1001.6 sps=248
+[rma s4] step=1265664 return=798.2 sps=248
+[rma s4] step=1267712 return=721.9 sps=249
+[rma s4] step=1269760 return=805.0 sps=249
+[rma s4] step=1271808 return=931.7 sps=249
+[rma s4] step=1273856 return=792.9 sps=249
+[rma s4] step=1275904 return=960.8 sps=249
+[rma s4] step=1277952 return=919.5 sps=249
+[rma s4] step=1280000 return=1018.7 sps=249
+[rma s4] step=1282048 return=935.0 sps=248
+[rma s4] step=1284096 return=750.1 sps=248
+[rma s4] step=1286144 return=735.6 sps=248
+[rma s4] step=1288192 return=1343.9 sps=248
+[rma s4] step=1290240 return=716.2 sps=248
+[rma s4] step=1292288 return=784.3 sps=248
+[rma s4] step=1294336 return=969.9 sps=248
+[rma s4] step=1296384 return=1091.8 sps=248
+[rma s4] step=1298432 return=1409.6 sps=248
+[rma s4] step=1300480 return=926.2 sps=248
+[rma s4] step=1302528 return=605.8 sps=249
+[rma s4] step=1304576 return=649.9 sps=249
+[rma s4] step=1306624 return=629.6 sps=249
+[rma s4] step=1308672 return=1187.7 sps=249
+[rma s4] step=1310720 return=691.7 sps=248
+[rma s4] step=1312768 return=736.2 sps=248
+[rma s4] step=1314816 return=956.6 sps=248
+[rma s4] step=1316864 return=682.9 sps=248
+[rma s4] step=1318912 return=1210.5 sps=248
+[rma s4] step=1320960 return=724.7 sps=248
+[rma s4] step=1323008 return=869.8 sps=248
+[rma s4] step=1325056 return=731.7 sps=248
+[rma s4] step=1327104 return=700.0 sps=248
+[rma s4] step=1329152 return=876.0 sps=248
+[rma s4] step=1331200 return=729.8 sps=248
+[rma s4] step=1333248 return=790.6 sps=248
+[rma s4] step=1335296 return=762.0 sps=248
+[rma s4] step=1337344 return=800.6 sps=248
+[rma s4] step=1339392 return=737.3 sps=248
+[rma s4] step=1341440 return=765.3 sps=248
+[rma s4] step=1343488 return=858.6 sps=248
+[rma s4] step=1345536 return=835.5 sps=247
+[rma s4] step=1347584 return=756.0 sps=247
+[rma s4] step=1349632 return=659.5 sps=247
+[rma s4] step=1351680 return=807.0 sps=248
+[rma s4] step=1353728 return=692.8 sps=248
+[rma s4] step=1355776 return=660.2 sps=248
+[rma s4] step=1357824 return=1758.5 sps=248
+[rma s4] step=1359872 return=623.4 sps=248
+[rma s4] step=1361920 return=771.1 sps=248
+[rma s4] step=1363968 return=789.3 sps=248
+[rma s4] step=1366016 return=630.7 sps=248
+[rma s4] step=1368064 return=958.2 sps=248
+[rma s4] step=1370112 return=710.2 sps=248
+[rma s4] step=1372160 return=713.4 sps=247
+[rma s4] step=1374208 return=787.8 sps=247
+[rma s4] step=1376256 return=668.7 sps=247
+[rma s4] step=1378304 return=606.3 sps=247
+[rma s4] step=1380352 return=717.8 sps=247
+[rma s4] step=1382400 return=739.6 sps=247
+[rma s4] step=1384448 return=732.5 sps=248
+[rma s4] step=1386496 return=673.4 sps=248
+[rma s4] step=1388544 return=807.6 sps=248
+[rma s4] step=1390592 return=990.5 sps=248
+[rma s4] step=1392640 return=769.4 sps=248
+[rma s4] step=1394688 return=724.4 sps=248
+[rma s4] step=1396736 return=764.2 sps=248
+[rma s4] step=1398784 return=674.0 sps=247
+[rma s4] step=1400832 return=961.9 sps=247
+[rma s4] step=1402880 return=586.6 sps=247
+[rma s4] step=1404928 return=592.7 sps=247
+[rma s4] step=1406976 return=742.0 sps=247
+[rma s4] step=1409024 return=997.0 sps=247
+[rma s4] step=1411072 return=635.9 sps=247
+[rma s4] step=1413120 return=1303.8 sps=247
+[rma s4] step=1415168 return=1092.8 sps=247
+[rma s4] step=1417216 return=724.0 sps=247
+[rma s4] step=1419264 return=730.9 sps=247
+[rma s4] step=1421312 return=778.7 sps=247
+[rma s4] step=1423360 return=620.2 sps=247
+[rma s4] step=1425408 return=724.7 sps=247
+[rma s4] step=1427456 return=669.0 sps=246
+[rma s4] step=1429504 return=809.6 sps=246
+[rma s4] step=1431552 return=712.4 sps=246
+[rma s4] step=1433600 return=1001.7 sps=246
+[rma s4] step=1435648 return=965.3 sps=246
+[rma s4] step=1437696 return=984.0 sps=246
+[rma s4] step=1439744 return=755.8 sps=246
+[rma s4] step=1441792 return=763.6 sps=246
+[rma s4] step=1443840 return=1011.1 sps=246
+[rma s4] step=1445888 return=755.0 sps=246
+[rma s4] step=1447936 return=1351.7 sps=246
+[rma s4] step=1449984 return=915.2 sps=246
+[rma s4] step=1452032 return=805.6 sps=246
+[rma s4] step=1454080 return=659.8 sps=246
+[rma s4] step=1456128 return=629.8 sps=246
+[rma s4] step=1458176 return=775.2 sps=245
+[rma s4] step=1460224 return=835.3 sps=245
+[rma s4] step=1462272 return=812.0 sps=245
+[rma s4] step=1464320 return=802.1 sps=245
+[rma s4] step=1466368 return=709.4 sps=245
+[rma s4] step=1468416 return=1005.2 sps=245
+[rma s4] step=1470464 return=696.5 sps=246
+[rma s4] step=1472512 return=1217.6 sps=246
+[rma s4] step=1474560 return=665.3 sps=246
+[rma s4] step=1476608 return=624.9 sps=246
+[rma s4] step=1478656 return=1233.8 sps=246
+[rma s4] step=1480704 return=633.5 sps=246
+[rma s4] step=1482752 return=770.7 sps=246
+[rma s4] step=1484800 return=911.1 sps=245
+[rma s4] step=1486848 return=672.5 sps=245
+[rma s4] step=1488896 return=947.9 sps=245
+[rma s4] step=1490944 return=946.8 sps=245
+[rma s4] step=1492992 return=665.4 sps=245
+[rma s4] step=1495040 return=725.5 sps=245
+[rma s4] step=1497088 return=1163.1 sps=245
+[rma s4] step=1499136 return=1093.4 sps=245
+[rma phase2 s4] step=1501184 return=984.9 mse=1.1296 sps=450
+[rma phase2 s4] step=1503232 return=737.2 mse=0.8270 sps=401
+[rma phase2 s4] step=1505280 return=544.6 mse=1.2048 sps=371
+[rma phase2 s4] step=1507328 return=550.7 mse=0.6804 sps=334
+[rma phase2 s4] step=1509376 return=621.8 mse=0.3750 sps=292
+[rma phase2 s4] step=1511424 return=625.3 mse=0.6447 sps=184
+[rma phase2 s4] step=1513472 return=543.4 mse=0.4504 sps=162
+[rma phase2 s4] step=1515520 return=642.8 mse=0.5270 sps=158
+[rma phase2 s4] step=1517568 return=582.6 mse=0.3232 sps=158
+[rma phase2 s4] step=1519616 return=660.0 mse=0.3629 sps=158
+[rma phase2 s4] step=1521664 return=1002.9 mse=0.3588 sps=159
+[rma phase2 s4] step=1523712 return=842.3 mse=0.3128 sps=158
+[rma phase2 s4] step=1525760 return=580.2 mse=0.4283 sps=144
+[rma phase2 s4] step=1527808 return=770.0 mse=0.2326 sps=135
+[rma phase2 s4] step=1529856 return=629.9 mse=0.3182 sps=134
+[rma phase2 s4] step=1531904 return=932.7 mse=0.2357 sps=135
+[rma phase2 s4] step=1533952 return=736.8 mse=0.2527 sps=136
+[rma phase2 s4] step=1536000 return=751.2 mse=0.2647 sps=137
+[rma phase2 s4] step=1538048 return=616.2 mse=0.3020 sps=137
+[rma phase2 s4] step=1540096 return=745.1 mse=0.2836 sps=128
+[rma phase2 s4] step=1542144 return=593.2 mse=0.2946 sps=126
+[rma phase2 s4] step=1544192 return=797.0 mse=0.2347 sps=125
+[rma phase2 s4] step=1546240 return=693.8 mse=0.2275 sps=126
+[rma phase2 s4] step=1548288 return=665.2 mse=0.2414 sps=127
+[rma phase2 s4] step=1550336 return=696.1 mse=0.2625 sps=127
+[rma phase2 s4] step=1552384 return=1306.4 mse=0.1811 sps=126
+[rma phase2 s4] step=1554432 return=696.6 mse=0.2211 sps=120
+[rma phase2 s4] step=1556480 return=970.2 mse=0.1989 sps=120
+[rma phase2 s4] step=1558528 return=698.9 mse=0.2059 sps=120
+[rma phase2 s4] step=1560576 return=733.4 mse=0.2395 sps=121
+[rma phase2 s4] step=1562624 return=921.5 mse=0.1856 sps=122
+[rma phase2 s4] step=1564672 return=732.2 mse=0.2489 sps=122
+[rma phase2 s4] step=1566720 return=667.7 mse=0.2356 sps=118
+[rma phase2 s4] step=1568768 return=579.9 mse=0.2971 sps=117
+[rma phase2 s4] step=1570816 return=733.1 mse=0.2535 sps=117
+[rma phase2 s4] step=1572864 return=719.7 mse=0.2281 sps=118
+[rma phase2 s4] step=1574912 return=891.0 mse=0.2109 sps=118
+[rma phase2 s4] step=1576960 return=724.6 mse=0.2457 sps=119
+[rma phase2 s4] step=1579008 return=676.9 mse=0.2779 sps=119
+[rma phase2 s4] step=1581056 return=958.8 mse=0.1849 sps=115
+[rma phase2 s4] step=1583104 return=670.2 mse=0.2625 sps=115
+[rma phase2 s4] step=1585152 return=783.5 mse=0.2545 sps=115
+[rma phase2 s4] step=1587200 return=780.6 mse=0.2124 sps=116
+[rma phase2 s4] step=1589248 return=637.9 mse=0.2127 sps=117
+[rma phase2 s4] step=1591296 return=655.1 mse=0.2128 sps=117
+[rma phase2 s4] step=1593344 return=781.7 mse=0.2066 sps=117
+[rma phase2 s4] step=1595392 return=767.5 mse=0.1586 sps=114
+[rma phase2 s4] step=1597440 return=687.8 mse=0.1961 sps=114
+[rma phase2 s4] step=1599488 return=831.3 mse=0.1931 sps=114
+[rma phase2 s4] step=1601536 return=817.0 mse=0.1778 sps=115
+[rma phase2 s4] step=1603584 return=953.8 mse=0.1680 sps=115
+[rma phase2 s4] step=1605632 return=1056.2 mse=0.1457 sps=115
+[rma phase2 s4] step=1607680 return=967.0 mse=0.1453 sps=113
+[rma phase2 s4] step=1609728 return=810.1 mse=0.1945 sps=113
+[rma phase2 s4] step=1611776 return=800.3 mse=0.1632 sps=113
+[rma phase2 s4] step=1613824 return=670.4 mse=0.1738 sps=113
+[rma phase2 s4] step=1615872 return=971.6 mse=0.1529 sps=114
+[rma phase2 s4] step=1617920 return=831.8 mse=0.1658 sps=114
+[rma phase2 s4] step=1619968 return=994.0 mse=0.1378 sps=114
+[rma phase2 s4] step=1622016 return=692.9 mse=0.2021 sps=112
+[rma phase2 s4] step=1624064 return=653.1 mse=0.1924 sps=112
+[rma phase2 s4] step=1626112 return=677.1 mse=0.2167 sps=112
+[rma phase2 s4] step=1628160 return=892.3 mse=0.1522 sps=112
+[rma phase2 s4] step=1630208 return=785.5 mse=0.1794 sps=112
+[rma phase2 s4] step=1632256 return=559.2 mse=0.2543 sps=111
+[rma phase2 s4] step=1634304 return=714.8 mse=0.1371 sps=112
+[rma phase2 s4] step=1636352 return=991.5 mse=0.1436 sps=112
+[rma phase2 s4] step=1638400 return=884.3 mse=0.1633 sps=110
+[rma phase2 s4] step=1640448 return=932.2 mse=0.1091 sps=109
+[rma phase2 s4] step=1642496 return=917.8 mse=0.1451 sps=109
+[rma phase2 s4] step=1644544 return=619.1 mse=0.1991 sps=110
+[rma phase2 s4] step=1646592 return=832.2 mse=0.1438 sps=110
+[rma phase2 s4] step=1648640 return=782.9 mse=0.1656 sps=111
+[rma phase2 s4] step=1650688 return=752.7 mse=0.1680 sps=111
+[rma phase2 s4] step=1652736 return=645.3 mse=0.1563 sps=111
+[rma phase2 s4] step=1654784 return=705.9 mse=0.1606 sps=110
+[rma phase2 s4] step=1656832 return=889.6 mse=0.1501 sps=110
+[rma phase2 s4] step=1658880 return=724.1 mse=0.1492 sps=110
+[rma phase2 s4] step=1660928 return=712.6 mse=0.1666 sps=111
+[rma phase2 s4] step=1662976 return=701.7 mse=0.1649 sps=111
+[rma phase2 s4] step=1665024 return=1016.2 mse=0.1152 sps=111
+[rma phase2 s4] step=1667072 return=769.1 mse=0.1472 sps=111
+[rma phase2 s4] step=1669120 return=734.4 mse=0.1888 sps=110
+[rma phase2 s4] step=1671168 return=695.0 mse=0.1620 sps=110
+[rma phase2 s4] step=1673216 return=885.8 mse=0.1426 sps=110
+[rma phase2 s4] step=1675264 return=770.7 mse=0.1610 sps=110
+[rma phase2 s4] step=1677312 return=593.4 mse=0.1998 sps=111
+[rma phase2 s4] step=1679360 return=602.8 mse=0.1394 sps=111
+[rma phase2 s4] step=1681408 return=859.7 mse=0.1570 sps=111
+[rma phase2 s4] step=1683456 return=711.7 mse=0.1686 sps=110
+[rma phase2 s4] step=1685504 return=639.0 mse=0.1712 sps=110
+[rma phase2 s4] step=1687552 return=910.4 mse=0.1608 sps=110
+[rma phase2 s4] step=1689600 return=648.4 mse=0.1580 sps=110
+[rma phase2 s4] step=1691648 return=824.5 mse=0.1436 sps=111
+[rma phase2 s4] step=1693696 return=532.4 mse=0.1713 sps=111
+[rma phase2 s4] step=1695744 return=810.1 mse=0.1248 sps=110
+[rma phase2 s4] step=1697792 return=608.9 mse=0.1681 sps=109
+[rma phase2 s4] step=1699840 return=634.9 mse=0.1462 sps=109
+[rma phase2 s4] step=1701888 return=826.7 mse=0.1410 sps=109
+[rma phase2 s4] step=1703936 return=770.6 mse=0.1638 sps=110
+[rma phase2 s4] step=1705984 return=772.2 mse=0.1264 sps=110
+[rma phase2 s4] step=1708032 return=771.2 mse=0.1525 sps=110
+[rma phase2 s4] step=1710080 return=689.0 mse=0.1980 sps=109
+[rma phase2 s4] step=1712128 return=744.2 mse=0.1686 sps=109
+[rma phase2 s4] step=1714176 return=775.6 mse=0.1545 sps=109
+[rma phase2 s4] step=1716224 return=709.5 mse=0.1318 sps=109
+[rma phase2 s4] step=1718272 return=672.6 mse=0.1931 sps=109
+[rma phase2 s4] step=1720320 return=895.4 mse=0.1223 sps=110
+[rma phase2 s4] step=1722368 return=630.4 mse=0.1483 sps=109
+[rma phase2 s4] step=1724416 return=851.6 mse=0.1307 sps=108
+[rma phase2 s4] step=1726464 return=749.4 mse=0.1682 sps=109
+[rma phase2 s4] step=1728512 return=752.2 mse=0.1448 sps=109
+[rma phase2 s4] step=1730560 return=719.3 mse=0.1533 sps=109
+[rma phase2 s4] step=1732608 return=936.9 mse=0.1317 sps=109
+[rma phase2 s4] step=1734656 return=887.1 mse=0.1000 sps=43
+[rma phase2 s4] step=1736704 return=734.8 mse=0.1399 sps=43
+[rma phase2 s4] step=1738752 return=940.8 mse=0.1622 sps=43
+[rma phase2 s4] step=1740800 return=698.4 mse=0.1424 sps=43
+[rma phase2 s4] step=1742848 return=783.8 mse=0.1107 sps=44
+[rma phase2 s4] step=1744896 return=753.9 mse=0.1422 sps=44
+[rma phase2 s4] step=1746944 return=607.6 mse=0.1773 sps=44
+[rma phase2 s4] step=1748992 return=893.8 mse=0.1174 sps=44
+[rma phase2 s4] step=1751040 return=1032.1 mse=0.1209 sps=44
+[rma phase2 s4] step=1753088 return=590.1 mse=0.1512 sps=44
+[rma phase2 s4] step=1755136 return=1096.6 mse=0.0879 sps=45
+[rma phase2 s4] step=1757184 return=1010.2 mse=0.1189 sps=45
+[rma phase2 s4] step=1759232 return=681.3 mse=0.1595 sps=45
+[rma phase2 s4] step=1761280 return=727.9 mse=0.1484 sps=45
+[rma phase2 s4] step=1763328 return=1026.1 mse=0.1227 sps=46
+[rma phase2 s4] step=1765376 return=801.1 mse=0.1198 sps=46
+[rma phase2 s4] step=1767424 return=657.9 mse=0.1799 sps=46
+[rma phase2 s4] step=1769472 return=878.6 mse=0.1491 sps=46
+[rma phase2 s4] step=1771520 return=1206.0 mse=0.1014 sps=47
+[rma phase2 s4] step=1773568 return=863.8 mse=0.1233 sps=47
+[rma phase2 s4] step=1775616 return=950.1 mse=0.1254 sps=47
+[rma phase2 s4] step=1777664 return=720.2 mse=0.1384 sps=47
+[rma phase2 s4] step=1779712 return=851.5 mse=0.0943 sps=47
+[rma phase2 s4] step=1781760 return=673.2 mse=0.1266 sps=48
+[rma phase2 s4] step=1783808 return=802.4 mse=0.1365 sps=48
+[rma phase2 s4] step=1785856 return=684.4 mse=0.1233 sps=48
+[rma phase2 s4] step=1787904 return=642.4 mse=0.1375 sps=48
+[rma phase2 s4] step=1789952 return=758.9 mse=0.0755 sps=48
+[rma phase2 s4] step=1792000 return=1158.2 mse=0.1077 sps=48
+[rma phase2 s4] step=1794048 return=843.9 mse=0.1222 sps=48
+[rma phase2 s4] step=1796096 return=689.1 mse=0.1484 sps=48
+[rma phase2 s4] step=1798144 return=858.9 mse=0.1166 sps=48
+[rma phase2 s4] step=1800192 return=645.9 mse=0.1387 sps=49
+[rma phase2 s4] step=1802240 return=840.4 mse=0.1158 sps=49
+[rma phase2 s4] step=1804288 return=611.4 mse=0.1691 sps=49
+[rma phase2 s4] step=1806336 return=758.2 mse=0.1210 sps=49
+[rma phase2 s4] step=1808384 return=647.5 mse=0.1707 sps=49
+[rma phase2 s4] step=1810432 return=596.9 mse=0.1563 sps=49
+[rma phase2 s4] step=1812480 return=688.7 mse=0.1618 sps=49
+[rma phase2 s4] step=1814528 return=717.0 mse=0.1133 sps=49
+[rma phase2 s4] step=1816576 return=693.0 mse=0.1575 sps=49
+[rma phase2 s4] step=1818624 return=798.0 mse=0.1367 sps=50
+[rma phase2 s4] step=1820672 return=668.9 mse=0.1510 sps=50
+[rma phase2 s4] step=1822720 return=686.2 mse=0.1426 sps=50
+[rma phase2 s4] step=1824768 return=675.0 mse=0.1286 sps=50
+[rma phase2 s4] step=1826816 return=1110.4 mse=0.0860 sps=50
+[rma phase2 s4] step=1828864 return=816.8 mse=0.1095 sps=50
+[rma phase2 s4] step=1830912 return=915.9 mse=0.1187 sps=50
+[rma phase2 s4] step=1832960 return=718.4 mse=0.1312 sps=50
+[rma phase2 s4] step=1835008 return=865.9 mse=0.1148 sps=50
+[rma phase2 s4] step=1837056 return=559.3 mse=0.1578 sps=50
+[rma phase2 s4] step=1839104 return=858.2 mse=0.1083 sps=51
+[rma phase2 s4] step=1841152 return=744.2 mse=0.1418 sps=51
+[rma phase2 s4] step=1843200 return=966.3 mse=0.0961 sps=51
+[rma phase2 s4] step=1845248 return=732.0 mse=0.1160 sps=51
+[rma phase2 s4] step=1847296 return=740.5 mse=0.1247 sps=51
+[rma phase2 s4] step=1849344 return=701.3 mse=0.1326 sps=51
+[rma phase2 s4] step=1851392 return=949.3 mse=0.1078 sps=50
+[rma phase2 s4] step=1853440 return=653.5 mse=0.1395 sps=50
+[rma phase2 s4] step=1855488 return=749.3 mse=0.1229 sps=50
+[rma phase2 s4] step=1857536 return=720.2 mse=0.1351 sps=50
+[rma phase2 s4] step=1859584 return=944.5 mse=0.0839 sps=50
+[rma phase2 s4] step=1861632 return=929.8 mse=0.1109 sps=50
+[rma phase2 s4] step=1863680 return=664.0 mse=0.1290 sps=50
+[rma phase2 s4] step=1865728 return=898.1 mse=0.0986 sps=49
+[rma phase2 s4] step=1867776 return=560.8 mse=0.1402 sps=49
+[rma phase2 s4] step=1869824 return=692.3 mse=0.1338 sps=49
+[rma phase2 s4] step=1871872 return=888.4 mse=0.1282 sps=49
+[rma phase2 s4] step=1873920 return=591.8 mse=0.1352 sps=49
+[rma phase2 s4] step=1875968 return=672.8 mse=0.1194 sps=49
+[rma phase2 s4] step=1878016 return=778.0 mse=0.1087 sps=49
+[rma phase2 s4] step=1880064 return=783.3 mse=0.0856 sps=49
+[rma phase2 s4] step=1882112 return=882.3 mse=0.1155 sps=50
+[rma phase2 s4] step=1884160 return=611.0 mse=0.1215 sps=50
+[rma phase2 s4] step=1886208 return=727.8 mse=0.1342 sps=50
+[rma phase2 s4] step=1888256 return=890.3 mse=0.1076 sps=50
+[rma phase2 s4] step=1890304 return=703.7 mse=0.1257 sps=50
+[rma phase2 s4] step=1892352 return=762.7 mse=0.1419 sps=50
+[rma phase2 s4] step=1894400 return=564.3 mse=0.0820 sps=50
+[rma phase2 s4] step=1896448 return=997.9 mse=0.1327 sps=51
+[rma phase2 s4] step=1898496 return=612.5 mse=0.1390 sps=51
+[rma phase2 s4] step=1900544 return=672.7 mse=0.1146 sps=51
+[rma phase2 s4] step=1902592 return=828.8 mse=0.1359 sps=51
+[rma phase2 s4] step=1904640 return=963.8 mse=0.1013 sps=51
+[rma phase2 s4] step=1906688 return=678.1 mse=0.1241 sps=52
+[rma phase2 s4] step=1908736 return=862.0 mse=0.0985 sps=52
+[rma phase2 s4] step=1910784 return=1197.7 mse=0.0875 sps=52
+[rma phase2 s4] step=1912832 return=985.0 mse=0.1038 sps=52
+[rma phase2 s4] step=1914880 return=795.4 mse=0.1103 sps=52
+[rma phase2 s4] step=1916928 return=836.8 mse=0.1034 sps=52
+[rma phase2 s4] step=1918976 return=654.6 mse=0.1456 sps=53
+[rma phase2 s4] step=1921024 return=793.9 mse=0.1249 sps=53
+[rma phase2 s4] step=1923072 return=809.2 mse=0.1134 sps=53
+[rma phase2 s4] step=1925120 return=713.9 mse=0.1481 sps=53
+[rma phase2 s4] step=1927168 return=594.8 mse=0.1236 sps=53
+[rma phase2 s4] step=1929216 return=1258.0 mse=0.0637 sps=53
+[rma phase2 s4] step=1931264 return=810.0 mse=0.1055 sps=54
+[rma phase2 s4] step=1933312 return=818.6 mse=0.1100 sps=54
+[rma phase2 s4] step=1935360 return=845.2 mse=0.1146 sps=54
+[rma phase2 s4] step=1937408 return=586.6 mse=0.1398 sps=54
+[rma phase2 s4] step=1939456 return=663.9 mse=0.1224 sps=54
+[rma phase2 s4] step=1941504 return=768.7 mse=0.1482 sps=54
+[rma phase2 s4] step=1943552 return=854.7 mse=0.1028 sps=55
+[rma phase2 s4] step=1945600 return=627.5 mse=0.1752 sps=55
+[rma phase2 s4] step=1947648 return=711.3 mse=0.1110 sps=55
+[rma phase2 s4] step=1949696 return=832.6 mse=0.1394 sps=55
+[rma phase2 s4] step=1951744 return=918.8 mse=0.1111 sps=54
+[rma phase2 s4] step=1953792 return=732.8 mse=0.1119 sps=54
+[rma phase2 s4] step=1955840 return=705.7 mse=0.1019 sps=54
+[rma phase2 s4] step=1957888 return=718.8 mse=0.1043 sps=54
+[rma phase2 s4] step=1959936 return=867.7 mse=0.0850 sps=54
+[rma phase2 s4] step=1961984 return=685.7 mse=0.1269 sps=54
+[rma phase2 s4] step=1964032 return=713.4 mse=0.1057 sps=54
+[rma phase2 s4] step=1966080 return=762.5 mse=0.1470 sps=54
+[rma phase2 s4] step=1968128 return=944.8 mse=0.1053 sps=42
+[rma phase2 s4] step=1970176 return=1053.2 mse=0.0845 sps=43
+[rma phase2 s4] step=1972224 return=572.5 mse=0.1329 sps=43
+[rma phase2 s4] step=1974272 return=616.6 mse=0.1000 sps=43
+[rma phase2 s4] step=1976320 return=856.7 mse=0.1334 sps=43
+[rma phase2 s4] step=1978368 return=856.2 mse=0.0787 sps=43
+[rma phase2 s4] step=1980416 return=913.1 mse=0.0990 sps=43
+[rma phase2 s4] step=1982464 return=700.9 mse=0.1197 sps=43
+[rma phase2 s4] step=1984512 return=995.0 mse=0.0857 sps=44
+[rma phase2 s4] step=1986560 return=906.5 mse=0.1101 sps=44
+[rma phase2 s4] step=1988608 return=987.3 mse=0.0914 sps=44
+[rma phase2 s4] step=1990656 return=737.5 mse=0.1198 sps=44
+[rma phase2 s4] step=1992704 return=778.0 mse=0.1031 sps=44
+[rma phase2 s4] step=1994752 return=768.6 mse=0.1086 sps=44
+[rma phase2 s4] step=1996800 return=957.6 mse=0.1302 sps=44
+[rma phase2 s4] step=1998848 return=1358.9 mse=0.0551 sps=45
+saved run to runs\screen_hopper\rma\seed_4
+{
+  "method": "rma",
+  "seed": 4,
+  "env_id": "Hopper-v5",
+  "n_params": 50,
+  "episodes_per_param": 2,
+  "max_episode_steps": 1000,
+  "true_z": {
+    "train_range_mean_return": 821.0526856606436,
+    "train_range_median_return": 823.6869609047942,
+    "nominal_mean_return": 1147.0100872946873,
+    "train_range_mean_length": 284.8,
+    "train_range_fall_rate": 0.97,
+    "nominal_mean_length": 340.2,
+    "nominal_fall_rate": 1.0
+  },
+  "const_z": {
+    "train_range_mean_return": 562.5510460996818,
+    "train_range_median_return": 418.2592036746352,
+    "nominal_mean_return": 1147.0100872946873,
+    "train_range_mean_length": 189.97,
+    "train_range_fall_rate": 1.0,
+    "nominal_mean_length": 340.2,
+    "nominal_fall_rate": 1.0
+  },
+  "zhat_mse_mean": 0.38968706848383317,
+  "zhat_error_by_dim": {
+    "z0_sq": 0.34189222798945124,
+    "z1_sq": 0.3434380047828441,
+    "z2_sq": 0.2598949543162908,
+    "z3_sq": 0.7704056686516553,
+    "z4_sq": 0.3312304458585561,
+    "z5_sq": 0.6135002490271689,
+    "z6_sq": 0.14301034647657573,
+    "z7_sq": 0.31412465104547754,
+    "gain_thigh_joint_sq": 0.0472594147635982,
+    "gain_thigh_joint_probe_floor_sq": 0.003348689158157625,
+    "gain_leg_joint_sq": 0.11862255774699208,
+    "gain_leg_joint_probe_floor_sq": 0.006281364748934384,
+    "gain_foot_joint_sq": 0.03785992960316418,
+    "gain_foot_joint_probe_floor_sq": 0.0021695132532127477,
+    "mass_sq": 0.2286556202734652,
+    "mass_probe_floor_sq": 0.001498140869548127,
+    "friction_sq": 0.06251825754148274,
+    "friction_probe_floor_sq": 0.0015553233434017523
+  },
+  "probe_r2": {
+    "gain_thigh_joint": 0.9891489744186401,
+    "gain_leg_joint": 0.9825075268745422,
+    "gain_foot_joint": 0.9929764270782471,
+    "mass": 0.9929777979850769,
+    "friction": 0.9937059283256531
+  },
+  "train_range_mean_return": 800.6718391716896,
+  "train_range_median_return": 827.1402899402756,
+  "nominal_mean_return": 1024.1707177291114,
+  "train_range_mean_length": 275.71,
+  "train_range_fall_rate": 0.97,
+  "nominal_mean_length": 316.1,
+  "nominal_fall_rate": 1.0
+}
